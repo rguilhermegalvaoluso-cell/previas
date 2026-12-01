@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Canoa Restaurante e Lanchonete | Cachoeirinha, Manaus</title>
+<meta name="description" content="Prévia de site para a Canoa Restaurante e Lanchonete, na Cachoeirinha, em Manaus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf5ea;--ink:#2a1a12;--muted:#6f5b4d;--red:#b3341f;--red2:#8f2514;--gold:#e0a43a;--card:#fff;--dark:#1f130d;--r:18px;--sh:0 10px 30px rgba(42,26,18,.10)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:'Fraunces',serif;line-height:1.1}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+section{padding:90px 0}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--red);font-weight:700;margin-bottom:12px}
+h2{font-size:clamp(2rem,4.5vw,3.1rem);margin-bottom:16px}
+.lead{color:var(--muted);max-width:620px}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--gold);z-index:200}
+.preview{background:var(--dark);color:#f3e3c8;font-size:.78rem;text-align:center;padding:7px 14px;position:relative;z-index:120}
+header{position:fixed;top:0;left:0;right:0;z-index:100;transition:.3s;margin-top:0}
+header.top{top:32px}
+header.scrolled{top:0;background:rgba(251,245,234,.9);backdrop-filter:blur(12px);box-shadow:0 2px 20px rgba(0,0,0,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-family:'Fraunces',serif;font-weight:800;font-size:1.45rem;color:#fff;transition:.3s}
+.logo small{display:block;font-family:'DM Sans';font-weight:500;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+header.scrolled .logo{color:var(--red)}
+nav ul{display:flex;gap:28px;list-style:none}
+nav a{color:#fff;font-weight:500;font-size:.95rem;position:relative;transition:.3s}
+header.scrolled nav a{color:var(--ink)}
+nav a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--gold);transition:.3s}
+nav a:hover::after{width:100%}
+.burger{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer;position:relative;z-index:130}
+.burger span{position:absolute;left:10px;right:10px;height:2px;background:#fff;transition:.3s}
+header.scrolled .burger span,.menu-open .burger span{background:var(--ink)}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
+.menu-open .burger span:nth-child(1){top:21px;transform:rotate(45deg)}
+.menu-open .burger span:nth-child(2){opacity:0}
+.menu-open .burger span:nth-child(3){top:21px;transform:rotate(-45deg)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:700;border:2px solid transparent;transition:.3s;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(0,0,0,.22)}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red2)}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}.btn-ghost:hover{background:#fff;color:var(--ink)}
+.btn-gold{background:var(--gold);color:var(--dark)}
+.btn svg{width:20px;height:20px}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;color:#fff;overflow:hidden;padding:120px 0 80px}
+.hero-bg{position:absolute;inset:-10% 0;background:url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1800&q=80') center/cover;will-change:transform}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(25,12,6,.88) 20%,rgba(25,12,6,.45));z-index:1}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{font-size:clamp(2.6rem,7vw,5rem);max-width:760px;margin-bottom:20px;font-weight:800}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero p{max-width:540px;font-size:1.15rem;opacity:.92;margin-bottom:34px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;width:26px;height:44px;border:2px solid rgba(255,255,255,.7);border-radius:14px}
+.scroll::after{content:"";position:absolute;top:8px;left:50%;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:sc 1.6s infinite}
+@keyframes sc{0%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(16px)}}
+.hl{position:relative;z-index:3;margin-top:-60px;padding:0}
+.hl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.hl-card{background:var(--card);border-radius:var(--r);padding:26px 22px;box-shadow:var(--sh);transition:.3s}
+.hl-card:hover{transform:translateY(-6px)}
+.hl-card svg{width:34px;height:34px;stroke:var(--red);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.hl-card h3{font-size:1.1rem;margin-bottom:4px;font-family:'DM Sans';font-weight:700}
+.hl-card p{font-size:.92rem;color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.frame{position:relative}
+.frame img.main{border-radius:var(--r);aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:var(--sh)}
+.frame::before{content:"";position:absolute;inset:-16px 16px 16px -16px;border:2px solid var(--gold);border-radius:var(--r);z-index:-1}
+.frame img.small{position:absolute;right:-22px;bottom:-26px;width:46%;border-radius:var(--r);border:6px solid var(--bg);aspect-ratio:1;object-fit:cover;box-shadow:var(--sh)}
+.about p{color:var(--muted);margin-bottom:16px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0 30px}
+.tab{padding:11px 22px;border-radius:999px;border:2px solid var(--red);background:transparent;color:var(--red);font-weight:700;cursor:pointer;font-family:inherit;transition:.3s;font-size:.95rem}
+.tab.active,.tab:hover{background:var(--red);color:#fff}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);transition:.3s}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(179,52,31,.18)}
+.card .im{overflow:hidden;aspect-ratio:4/3}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover img{transform:scale(1.1)}
+.card .tx{padding:20px 22px 24px}
+.card h3{font-size:1.25rem;margin-bottom:6px}
+.card p{font-size:.93rem;color:var(--muted)}
+.panel{display:none}.panel.active{display:grid;animation:fade .5s}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.note{margin-top:22px;font-size:.88rem;color:var(--muted)}
+.gallery{background:var(--dark)}
+.gallery h2,.gallery .lead{color:#f6e9d3}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:14px;margin-top:34px}
+.mosaic button{border:0;padding:0;border-radius:14px;overflow:hidden;cursor:zoom-in;background:#000;position:relative}
+.mosaic button:nth-child(1){grid-column:span 2;grid-row:span 2}
+.mosaic button:nth-child(4){grid-row:span 2}
+.mosaic button:nth-child(6){grid-column:span 2}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.mosaic button:hover img{transform:scale(1.08);filter:brightness(1.1)}
+.lb{position:fixed;inset:0;background:rgba(10,5,2,.93);z-index:300;display:none;align-items:center;justify-content:center}
+.lb.on{display:flex}
+.lb img{max-width:90vw;max-height:84vh;border-radius:10px}
+.lb button{position:absolute;background:rgba(255,255,255,.14);color:#fff;border:0;width:48px;height:48px;border-radius:50%;font-size:1.6rem;cursor:pointer;transition:.3s}
+.lb button:hover{background:var(--red)}
+.lb .x{top:20px;right:20px}.lb .p{left:16px;top:50%}.lb .n{right:16px;top:50%}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:40px;position:relative;counter-reset:s}
+.step{background:var(--card);border-radius:var(--r);padding:30px 24px;box-shadow:var(--sh);position:relative;transition:.3s}
+.step:hover{transform:translateY(-6px)}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--red);color:#fff;font-family:'Fraunces';font-weight:800;font-size:1.3rem;margin-bottom:16px}
+.step h3{font-size:1.2rem;margin-bottom:6px}.step p{font-size:.93rem;color:var(--muted)}
+.faq{max-width:780px;margin:36px auto 0}
+.qa{background:var(--card);border-radius:14px;margin-bottom:12px;box-shadow:var(--sh);overflow:hidden}
+.qa button{width:100%;text-align:left;background:none;border:0;padding:20px 24px;font:700 1.02rem 'DM Sans';color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.qa button::after{content:"+";font-size:1.6rem;color:var(--red);transition:.3s;line-height:1}
+.qa.open button::after{transform:rotate(45deg)}
+.qa .a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.qa .a p{padding:0 24px 22px;color:var(--muted)}
+.loc-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:stretch}
+.info{background:var(--card);border-radius:var(--r);padding:34px;box-shadow:var(--sh)}
+.info dt{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:700;margin-top:18px}
+.info dt:first-child{margin-top:0}
+.info dd{font-size:1.02rem}
+.info .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.map{border-radius:var(--r);overflow:hidden;min-height:380px;box-shadow:var(--sh)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0}
+.final{background:linear-gradient(135deg,var(--red2),var(--red));color:#fff;text-align:center;padding:90px 0}
+.final h2{max-width:720px;margin:0 auto 14px}
+.final p{opacity:.92;max-width:520px;margin:0 auto 30px}
+footer{background:var(--dark);color:#d9c7ac;padding:60px 0 100px}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}
+footer h4{color:#fff;margin-bottom:12px;font-family:'DM Sans'}
+footer li{list-style:none;margin-bottom:6px}
+footer a:hover{color:var(--gold)}
+.f-note{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;font-size:.82rem;opacity:.85}
+.float{position:fixed;right:18px;bottom:18px;z-index:150;display:flex;flex-direction:column;gap:12px;align-items:flex-end}
+.fb{position:relative;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.3);transition:.3s;background:#25D366}
+.fb:hover{transform:scale(1.1)}
+.fb svg{width:32px;height:32px;fill:#fff}
+.fb.wa{animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55),0 8px 22px rgba(0,0,0,.3)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0),0 8px 22px rgba(0,0,0,.3)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 8px 22px rgba(0,0,0,.3)}}
+.fb .tip{position:absolute;right:72px;background:var(--dark);color:#fff;font-size:.85rem;padding:7px 13px;border-radius:8px;white-space:nowrap;opacity:0;pointer-events:none;transform:translateX(8px);transition:.3s}
+.fb:hover .tip{opacity:1;transform:none}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+.hero h1,.hero p,.hero .cta{animation:up .9s both}
+.hero p{animation-delay:.15s}.hero .cta{animation-delay:.3s}
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@media(max-width:900px){
+ section{padding:64px 0}
+ .burger{display:block}
+ nav{position:fixed;inset:0;background:var(--bg);display:flex;align-items:center;justify-content:center;transform:translateX(100%);transition:.4s;z-index:120}
+ .menu-open nav{transform:none}
+ nav ul{flex-direction:column;align-items:center;gap:26px}
+ nav a{color:var(--ink)!important;font-size:1.4rem;font-family:'Fraunces'}
+ .menu-open .logo{color:var(--red);position:relative;z-index:130}
+ .hl-grid{grid-template-columns:1fr 1fr}
+ .about-grid,.loc-grid{grid-template-columns:1fr}
+ .grid3{grid-template-columns:1fr 1fr}
+ .steps{grid-template-columns:1fr 1fr}
+ .mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
+ .mosaic button:nth-child(1){grid-column:span 2}
+ .mosaic button:nth-child(6){grid-column:span 2}
+ .f-grid{grid-template-columns:1fr}
+ .frame img.small{right:-6px}
+}
+@media(max-width:560px){
+ .grid3,.steps,.hl-grid{grid-template-columns:1fr}
+ .hl{margin-top:-40px}
+ .fb{width:54px;height:54px}.fb svg{width:28px;height:28px}
+ .float{right:12px;bottom:12px}
+ .btn{padding:14px 22px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<div class="preview">Prévia de site — proposta criada por Renan, divulgação digital em Manaus. Este não é o site oficial da empresa.</div>
+<header id="hd" class="top">
+ <div class="wrap nav">
+  <a href="#inicio" class="logo">Canoa<small>Restaurante e Lanchonete</small></a>
+  <button class="burger" id="bg" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+  <nav id="nv"><ul>
+   <li><a href="#sobre">Sobre</a></li><li><a href="#cardapio">Cardápio</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#como">Como pedir</a></li><li><a href="#faq">Dúvidas</a></li><li><a href="#contato">Contato</a></li>
+  </ul></nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <div class="hero-bg" id="hbg"></div>
+ <div class="wrap">
+  <h1>Sanduíche, lanche e refeição <em>na Cachoeirinha</em></h1>
+  <p>A Canoa é restaurante e lanchonete na Av. Carvalho Leal. Chame no WhatsApp e combine seu pedido.</p>
+  <div class="cta">
+   <a class="btn btn-red" href="https://wa.me/5592991711511?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.200-3.4-8.300zM12 21.700c-1.800 0-3.600-.5-5.100-1.400l-.4-.2-3.800 1 1-3.700-.2-.4a9.900 9.900 0 0 1-1.500-5.200C2.100 6.400 6.500 2 12 2c2.600 0 5.100 1 7 2.900a9.800 9.800 0 0 1 2.900 7c0 5.400-4.500 9.800-9.900 9.800zm5.400-7.400c-.3-.1-1.800-.9-2-1s-.5-.1-.7.1-.8 1-1 1.200-.4.200-.7.100a8 8 0 0 1-4-3.500c-.3-.5.300-.5.900-1.600.1-.2.100-.4 0-.5l-.9-2.200c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400s-1 1-1 2.500 1.100 2.900 1.200 3.100c.1.200 2.100 3.200 5.100 4.500 1.900.8 2.600.9 3.500.7.600-.1 1.800-.7 2-1.400.3-.7.300-1.300.2-1.400-.1-.2-.3-.3-.6-.4z"/></svg>Fazer pedido pelo WhatsApp</a>
+   <a class="btn btn-ghost" href="#cardapio">Ver o cardápio</a>
+  </div>
+ </div>
+ <div class="scroll"></div>
+</section>
+
+<section class="hl">
+ <div class="wrap hl-grid">
+  <div class="hl-card rv"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.100 7-11a7 7 0 0 0-14 0c0 4.900 7 11 7 11z"/><circle cx="12" cy="10" r="2.500"/></svg><h3>Cachoeirinha</h3><p>Av. Carvalho Leal, 1025, Manaus</p></div>
+  <div class="hl-card rv"><svg viewBox="0 0 24 24"><path d="M21 11.500a8.500 8.500 0 0 1-12.600 7.400L3 20.500l1.600-5A8.500 8.500 0 1 1 21 11.500z"/></svg><h3>WhatsApp</h3><p>(92) 99171-1511</p></div>
+  <div class="hl-card rv"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.300 6.900.9-5 4.800 1.200 6.800L12 17.500 5.900 20.800 7.100 14 2.100 9.200 9 8.300z"/></svg><h3 data-count="4.2">Nota 4,2</h3><p>de 5 no Bendito Guia</p></div>
+  <div class="hl-card rv"><svg viewBox="0 0 24 24"><path d="M4 11h16M5 11a7 7 0 0 1 14 0M3 15h18l-1.500 4h-15z"/></svg><h3>Sanduíches e lanches</h3><p>Pedido combinado direto no chat</p></div>
+ </div>
+</section>
+
+<section id="sobre" class="about">
+ <div class="wrap about-grid">
+  <div class="frame rv">
+   <img class="main" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1000&q=80" alt="Mesa de restaurante com pratos servidos" loading="lazy">
+   <img class="small" src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=600&q=80" alt="Sanduíche" loading="lazy">
+  </div>
+  <div class="rv">
+   <span class="eyebrow">Sobre a Canoa</span>
+   <h2>Comida de bairro, com atendimento direto</h2>
+   <p>A Canoa Restaurante e Lanchonete fica na Avenida Carvalho Leal, na Cachoeirinha, zona sul de Manaus. É o tipo de lugar para resolver o almoço, o lanche da tarde ou o jantar sem complicação.</p>
+   <p>Para saber o que está saindo hoje, tirar dúvidas ou combinar o pedido, o caminho mais rápido é o WhatsApp.</p>
+   <a class="btn btn-red" href="https://wa.me/5592991711511" target="_blank" rel="noopener">Falar com a Canoa</a>
+  </div>
+ </div>
+</section>
+
+<section id="cardapio" style="background:#f4e9d6">
+ <div class="wrap">
+  <span class="eyebrow">Cardápio</span>
+  <h2 class="rv">O que você encontra por aqui</h2>
+  <p class="lead rv">Categorias típicas de restaurante e lanchonete. Os itens e valores do dia são confirmados pelo WhatsApp.</p>
+  <div class="tabs rv" role="tablist">
+   <button class="tab active" data-t="a">Sanduíches</button>
+   <button class="tab" data-t="b">Lanches</button>
+   <button class="tab" data-t="c">Refeições</button>
+  </div>
+  <div class="grid3 panel active" id="a">
+   <div class="card"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&q=80" alt="Hambúrguer"></div><div class="tx"><h3>Hambúrgueres</h3><p>Pão, carne e acompanhamentos. Pergunte as opções disponíveis.</p></div></div>
+   <div class="card"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700&q=80" alt="Sanduíche"></div><div class="tx"><h3>Sanduíches</h3><p>Opções para o lanche rápido ou para acompanhar o almoço.</p></div></div>
+   <div class="card"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=700&q=80" alt="Hambúrguer com batatas"></div><div class="tx"><h3>Com batata</h3><p>Consulte combos e acompanhamentos pelo WhatsApp.</p></div></div>
+  </div>
+  <div class="grid3 panel" id="b">
+   <div class="card"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1509722747041-616f39b57569?w=700&q=80" alt="Lanche"></div><div class="tx"><h3>Lanches do dia</h3><p>Opções para o café da tarde e para matar a fome.</p></div></div>
+   <div class="card"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1550317138-10000687a72b?w=700&q=80" alt="Lanche artesanal"></div><div class="tx"><h3>Salgados e petiscos</h3><p>Pergunte o que está disponível hoje.</p></div></div>
+   <div class="card"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=700&q=80" alt="Lanche completo"></div><div class="tx"><h3>Lanche completo</h3><p>Monte seu pedido direto no chat.</p></div></div>
+  </div>
+  <div class="grid3 panel" id="c">
+   <div class="card"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=700&q=80" alt="Prato de refeição"></div><div class="tx"><h3>Pratos do dia</h3><p>Pergunte qual é o prato de hoje.</p></div></div>
+   <div class="card"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80" alt="Prato servido"></div><div class="tx"><h3>Almoço e jantar</h3><p>Refeições servidas no restaurante.</p></div></div>
+   <div class="card"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1481070555726-e2fe8357725c?w=700&q=80" alt="Comida"></div><div class="tx"><h3>Sob consulta</h3><p>Dúvidas sobre opções? Chame no WhatsApp.</p></div></div>
+  </div>
+  <p class="note">Imagens ilustrativas. O cardápio real e os valores são informados pela Canoa.</p>
+ </div>
+</section>
+
+<section class="gallery" id="galeria">
+ <div class="wrap">
+  <span class="eyebrow" style="color:var(--gold)">Galeria</span>
+  <h2 class="rv">Para dar fome</h2>
+  <p class="lead rv" style="color:#d9c7ac">Imagens ilustrativas do estilo de comida de restaurante e lanchonete.</p>
+  <div class="mosaic">
+   <button data-i="0"><img loading="lazy" src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80" alt="Comida"></button>
+   <button data-i="1"><img loading="lazy" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&q=80" alt="Hambúrguer"></button>
+   <button data-i="2"><img loading="lazy" src="https://images.unsplash.com/photo-1619096252214-ef06c45683e3?w=800&q=80" alt="Hambúrguer"></button>
+   <button data-i="3"><img loading="lazy" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80" alt="Ambiente de restaurante"></button>
+   <button data-i="4"><img loading="lazy" src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=800&q=80" alt="Lanche"></button>
+   <button data-i="5"><img loading="lazy" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&q=80" alt="Prato"></button>
+  </div>
+ </div>
+</section>
+<div class="lb" id="lb"><button class="x" aria-label="Fechar">&times;</button><button class="p" aria-label="Anterior">&#8249;</button><img alt=""><button class="n" aria-label="Próxima">&#8250;</button></div>
+
+<section id="como">
+ <div class="wrap">
+  <span class="eyebrow">Como pedir</span>
+  <h2 class="rv">Simples assim</h2>
+  <div class="steps">
+   <div class="step rv"><h3>Chame no WhatsApp</h3><p>Toque no botão verde e mande sua mensagem.</p></div>
+   <div class="step rv"><h3>Escolha</h3><p>Veja as opções do dia e tire suas dúvidas.</p></div>
+   <div class="step rv"><h3>Confirme</h3><p>Combine os detalhes direto com a Canoa.</p></div>
+   <div class="step rv"><h3>Aproveite</h3><p>Venha à Av. Carvalho Leal ou combine como receber.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="faq" style="background:#f4e9d6">
+ <div class="wrap">
+  <div style="text-align:center"><span class="eyebrow">Perguntas frequentes</span><h2 class="rv">Dúvidas comuns</h2></div>
+  <div class="faq">
+   <div class="qa rv"><button>Como faço meu pedido?</button><div class="a"><p>Pelo WhatsApp (92) 99171-1511. É só mandar mensagem.</p></div></div>
+   <div class="qa rv"><button>Onde fica a Canoa?</button><div class="a"><p>Na Avenida Carvalho Leal, 1025, bairro Cachoeirinha, Manaus. Use o botão de rota na seção de contato.</p></div></div>
+   <div class="qa rv"><button>Qual o horário de funcionamento?</button><div class="a"><p>Chame no WhatsApp para confirmar o horário de hoje.</p></div></div>
+   <div class="qa rv"><button>Qual o cardápio e os valores?</button><div class="a"><p>As opções e valores do dia são passados pela própria Canoa no WhatsApp.</p></div></div>
+   <div class="qa rv"><button>Tem entrega?</button><div class="a"><p>Pergunte no WhatsApp se a entrega está disponível para o seu endereço.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="contato">
+ <div class="wrap">
+  <span class="eyebrow">Localização e contato</span>
+  <h2 class="rv">Venha nos visitar</h2>
+  <div class="loc-grid">
+   <div class="info rv">
+    <dl>
+     <dt>Endereço</dt><dd>Av. Carvalho Leal, 1025<br>Cachoeirinha, Manaus - AM, 69065-000</dd>
+     <dt>WhatsApp</dt><dd>(92) 99171-1511</dd>
+     <dt>Horário</dt><dd>Consulte pelo WhatsApp</dd>
+    </dl>
+    <div class="row">
+     <a class="btn btn-red" href="https://wa.me/5592991711511" target="_blank" rel="noopener">WhatsApp</a>
+     <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=Av.+Carvalho+Leal,+1025,+Cachoeirinha,+Manaus,+AM" target="_blank" rel="noopener">Como chegar</a>
+    </div>
+   </div>
+   <div class="map rv"><iframe title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Av.+Carvalho+Leal,+1025,+Cachoeirinha,+Manaus,+AM&output=embed"></iframe></div>
+  </div>
+ </div>
+</section>
+
+<section class="final">
+ <div class="wrap">
+  <h2 class="rv">Bateu a fome? Chama a Canoa.</h2>
+  <p class="rv">Mande uma mensagem e combine seu pedido agora.</p>
+  <a class="btn btn-gold" href="https://wa.me/5592991711511?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="f-grid">
+   <div><h3 style="color:#fff;font-size:1.5rem;margin-bottom:8px">Canoa</h3><p>Restaurante e Lanchonete<br>Av. Carvalho Leal, 1025, Cachoeirinha, Manaus - AM</p></div>
+   <div><h4>Links</h4><ul><li><a href="#sobre">Sobre</a></li><li><a href="#cardapio">Cardápio</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#faq">Dúvidas</a></li></ul></div>
+   <div><h4>Contato</h4><ul><li><a href="https://wa.me/5592991711511" target="_blank" rel="noopener">(92) 99171-1511</a></li><li><a href="#contato">Como chegar</a></li></ul></div>
+  </div>
+  <div class="f-note">Prévia de site — proposta criada por Renan, divulgação digital em Manaus. Este não é o site oficial da empresa.</div>
+ </div>
+</footer>
+
+<div class="float">
+ <a class="fb wa" href="https://wa.me/5592991711511" target="_blank" rel="noopener" aria-label="WhatsApp"><span class="tip">Fale conosco</span><svg viewBox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3zM12 21.700c-1.800 0-3.600-.5-5.100-1.400l-.4-.2-3.800 1 1-3.700-.2-.4a9.900 9.900 0 0 1-1.500-5.200C2.100 6.400 6.500 2 12 2c2.600 0 5.100 1 7 2.900a9.800 9.800 0 0 1 2.900 7c0 5.400-4.500 9.800-9.900 9.800zm5.400-7.400c-.3-.1-1.800-.9-2-1s-.5-.1-.7.1-.8 1-1 1.200-.4.200-.7.100a8 8 0 0 1-4-3.500c-.3-.5.300-.5.900-1.600.1-.2.100-.4 0-.5l-.9-2.200c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400s-1 1-1 2.500 1.100 2.900 1.200 3.100c.1.200 2.100 3.200 5.100 4.500 1.900.8 2.600.9 3.500.7.600-.1 1.800-.7 2-1.400.3-.7.300-1.300.2-1.400-.1-.2-.3-.3-.6-.4z"/></svg></a>
+</div>
+
+<script>
+(function(){
+var hd=document.getElementById('hd'),pg=document.getElementById('progress'),hb=document.getElementById('hbg');
+function onS(){var y=window.scrollY,h=document.documentElement.scrollHeight-innerHeight;
+ pg.style.width=(h>0?y/h*100:0)+'%';
+ hd.classList.toggle('scrolled',y>40);hd.classList.toggle('top',y<=40);
+ if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&y<innerHeight)hb.style.transform='translateY('+y*0.25+'px)';}
+addEventListener('scroll',onS,{passive:true});onS();
+var bg=document.getElementById('bg');
+function tog(f){document.body.classList.toggle('menu-open',f);hd.classList.toggle('menu-open',f)}
+bg.onclick=function(){tog(!hd.classList.contains('menu-open'))};
+document.querySelectorAll('nav a').forEach(function(a){a.onclick=function(){tog(false)}});
+var io=new IntersectionObserver(function(es){es.forEach(function(e,i){if(e.isIntersecting){setTimeout(function(){e.target.classList.add('in')},(i%4)*90);io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+document.querySelectorAll('.tab').forEach(function(t){t.onclick=function(){
+ document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('active')});t.classList.add('active');
+ document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('active')});document.getElementById(t.dataset.t).classList.add('active')}});
+document.querySelectorAll('.qa').forEach(function(q){q.querySelector('button').onclick=function(){
+ var a=q.querySelector('.a'),o=q.classList.contains('open');
+ document.querySelectorAll('.qa.open').forEach(function(x){x.classList.remove('open');x.querySelector('.a').style.maxHeight=0});
+ if(!o){q.classList.add('open');a.style.maxHeight=a.scrollHeight+'px'}}});
+var imgs=[].map.call(document.querySelectorAll('.mosaic img'),function(i){return i.src}),cur=0,lb=document.getElementById('lb'),li=lb.querySelector('img');
+function show(n){cur=(n+imgs.length)%imgs.length;li.src=imgs[cur].replace(/w=\d+/,'w=1800')}
+document.querySelectorAll('.mosaic button').forEach(function(b){b.onclick=function(){show(+b.dataset.i);lb.classList.add('on')}});
+lb.querySelector('.x').onclick=function(){lb.classList.remove('on')};
+lb.querySelector('.p').onclick=function(){show(cur-1)};lb.querySelector('.n').onclick=function(){show(cur+1)};
+lb.onclick=function(e){if(e.target===lb)lb.classList.remove('on')};
+addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+})();
+</script>
+</body>
+</html>
