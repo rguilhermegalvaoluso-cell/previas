@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Barbearia Mr Chefinho — Cachoeirinha, Manaus</title>
+<meta name="description" content="Barbearia Mr Chefinho na Av. Codajás, Cachoeirinha, Manaus. Corte, barba e acabamento. Fale pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0c0a;--bg2:#17130f;--card:#1e1913;--wood:#3a2a1c;--gold:#c9a24b;--gold2:#e6c878;--cream:#f4ecdc;--muted:#b9ad98;--r:18px;--sh:0 14px 40px rgba(0,0,0,.45)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{background:var(--bg);color:var(--cream);font-family:'DM Sans',sans-serif;line-height:1.65;overflow-x:hidden;padding-top:36px}
+h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.15}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+section{padding:96px 0}
+.eyebrow{color:var(--gold);letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;font-weight:700;margin-bottom:14px;display:block}
+h2{font-size:clamp(2rem,4.6vw,3.2rem);margin-bottom:18px}
+.lead{color:var(--muted);max-width:620px}
+.preview{position:absolute;top:0;left:0;right:0;height:36px;background:#000;color:var(--gold2);font-size:.72rem;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 10px;z-index:120;line-height:1.2}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:200}
+header{position:fixed;top:36px;left:0;right:0;z-index:100;transition:.3s;padding:18px 0}
+header.solid{background:rgba(14,12,10,.88);backdrop-filter:blur(14px);padding:10px 0;box-shadow:0 6px 24px rgba(0,0,0,.4);top:0}
+.nav{display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:'Playfair Display',serif;font-weight:800;font-size:1.3rem;letter-spacing:.02em}
+.logo b{color:var(--gold)}
+nav ul{display:flex;gap:30px;list-style:none}
+nav a{font-size:.92rem;position:relative;padding:4px 0}
+nav a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--gold);transition:.3s}
+nav a:hover::after{width:100%}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;position:relative}
+.burger span{position:absolute;left:10px;right:10px;height:2px;background:var(--cream);transition:.3s}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
+.burger.open span:nth-child(1){top:21px;transform:rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){top:21px;transform:rotate(-45deg)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:700;font-size:.98rem;border:2px solid var(--gold);transition:.3s;cursor:pointer;font-family:inherit}
+.btn.gold{background:var(--gold);color:#1a1209}
+.btn.gold:hover{background:var(--gold2);transform:translateY(-3px);box-shadow:0 12px 28px rgba(201,162,75,.35)}
+.btn.ghost{color:var(--cream)}
+.btn.ghost:hover{background:rgba(201,162,75,.15);transform:translateY(-3px)}
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;margin-top:-36px;padding:140px 0 100px}
+.hero-bg{position:absolute;inset:-60px 0;background:url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1800&q=80') center/cover;will-change:transform}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(14,12,10,.93) 20%,rgba(14,12,10,.55) 70%,rgba(14,12,10,.8));z-index:1}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{font-size:clamp(2.5rem,7vw,5.2rem);font-weight:800;max-width:800px;margin-bottom:22px}
+.hero h1 em{color:var(--gold);font-style:italic}
+.hero p{font-size:1.15rem;color:#d8cdb8;max-width:540px;margin-bottom:34px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;width:26px;height:44px;border:2px solid var(--gold);border-radius:20px}
+.scroll::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;border-radius:2px;background:var(--gold);transform:translateX(-50%);animation:sc 1.6s infinite}
+@keyframes sc{0%{opacity:1;top:8px}100%{opacity:0;top:24px}}
+.hero .wrap>*{animation:up .9s both}
+.hero .wrap>*:nth-child(2){animation-delay:.15s}.hero .wrap>*:nth-child(3){animation-delay:.3s}.hero .wrap>*:nth-child(4){animation-delay:.45s}
+@keyframes up{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+.strip{padding:0;margin-top:-60px;position:relative;z-index:5}
+.cards4{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.hl{background:var(--card);border:1px solid rgba(201,162,75,.18);border-radius:var(--r);padding:26px;box-shadow:var(--sh);transition:.3s}
+.hl:hover{transform:translateY(-6px);border-color:var(--gold)}
+.hl svg{width:34px;height:34px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.hl h3{font-size:1.1rem;margin-bottom:6px}
+.hl p{color:var(--muted);font-size:.93rem}
+.two{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
+.frame{position:relative}
+.frame img{border-radius:var(--r);width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:var(--sh);position:relative;z-index:1}
+.frame::before{content:"";position:absolute;inset:22px -22px -22px 22px;border:2px solid var(--gold);border-radius:var(--r)}
+.about p{color:var(--muted);margin-bottom:16px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0}
+.tab{background:none;border:1px solid rgba(201,162,75,.4);color:var(--cream);padding:10px 22px;border-radius:999px;cursor:pointer;font:inherit;font-weight:500;transition:.3s}
+.tab.on,.tab:hover{background:var(--gold);color:#1a1209}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.svc{background:var(--card);border-radius:var(--r);overflow:hidden;transition:.35s;border:1px solid rgba(255,255,255,.05)}
+.svc:hover{transform:translateY(-8px);box-shadow:0 18px 44px rgba(201,162,75,.18);border-color:var(--gold)}
+.svc .im{overflow:hidden;aspect-ratio:4/3}
+.svc img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.svc:hover img{transform:scale(1.1)}
+.svc div.t{padding:20px 22px 24px}
+.svc h3{font-size:1.25rem;margin-bottom:6px}
+.svc p{color:var(--muted);font-size:.93rem}
+.svc.hide{display:none}
+.note{margin-top:26px;color:var(--muted);font-size:.9rem}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:14px}
+.mosaic button{border:0;padding:0;border-radius:14px;overflow:hidden;cursor:zoom-in;background:var(--card)}
+.mosaic button:nth-child(1){grid-column:span 2;grid-row:span 2}
+.mosaic button:nth-child(4){grid-row:span 2}
+.mosaic button:nth-child(7){grid-column:span 2}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.mosaic button:hover img{transform:scale(1.08);filter:brightness(1.15)}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.93);z-index:300;display:none;align-items:center;justify-content:center}
+.lb.open{display:flex}
+.lb img{max-width:90vw;max-height:84vh;border-radius:10px}
+.lb button{position:absolute;background:rgba(255,255,255,.1);border:0;color:#fff;width:50px;height:50px;border-radius:50%;font-size:1.6rem;cursor:pointer;transition:.3s}
+.lb button:hover{background:var(--gold);color:#000}
+.lb .x{top:20px;right:20px}.lb .pv{left:16px}.lb .nx{right:16px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;counter-reset:s}
+.step{position:relative;padding:34px 26px 28px;background:var(--bg2);border-radius:var(--r);border-top:3px solid var(--gold);counter-increment:s}
+.step::before{content:"0" counter(s);font-family:'Playfair Display',serif;font-size:3rem;color:var(--gold);opacity:.35;position:absolute;top:10px;right:20px;font-weight:800}
+.step h3{margin-bottom:8px;font-size:1.2rem}.step p{color:var(--muted);font-size:.95rem}
+.faq{max-width:780px;margin:36px auto 0}
+.q{border-bottom:1px solid rgba(201,162,75,.25)}
+.q button{width:100%;text-align:left;background:none;border:0;color:var(--cream);font:700 1.05rem 'DM Sans',sans-serif;padding:22px 44px 22px 0;cursor:pointer;position:relative}
+.q button::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:1.6rem;color:var(--gold);transition:.3s}
+.q.open button::after{transform:translateY(-50%) rotate(45deg)}
+.q .a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.q .a p{color:var(--muted);padding-bottom:22px}
+.map{border-radius:var(--r);overflow:hidden;min-height:360px;box-shadow:var(--sh);border:1px solid rgba(201,162,75,.25)}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;filter:grayscale(.4) contrast(1.05)}
+.info p{color:var(--muted);margin-bottom:14px}
+.info strong{color:var(--cream)}
+.final{background:linear-gradient(rgba(14,12,10,.82),rgba(14,12,10,.88)),url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1600&q=80') center/cover fixed;text-align:center;padding:110px 0}
+.final h2{max-width:720px;margin-inline:auto}
+.final p{color:#d8cdb8;margin:0 auto 30px;max-width:520px}
+footer{background:#080706;padding:60px 0 30px;border-top:1px solid rgba(201,162,75,.2)}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:36px}
+footer h4{color:var(--gold);margin-bottom:12px;font-size:.85rem;letter-spacing:.15em;text-transform:uppercase}
+footer li{list-style:none;margin-bottom:8px;color:var(--muted);font-size:.93rem}
+footer a:hover{color:var(--gold)}
+.pv-note{border-top:1px solid rgba(255,255,255,.08);padding-top:20px;font-size:.8rem;color:var(--muted);text-align:center}
+.float{position:fixed;right:18px;bottom:18px;z-index:150;display:flex;flex-direction:column;gap:12px;align-items:flex-end}
+.fb{width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.45);transition:.3s;position:relative}
+.fb svg{width:32px;height:32px;fill:#fff}
+.fb:hover{transform:scale(1.12)}
+.fb.wa{background:#25D366;animation:pulse 2.2s infinite}
+.fb.ig{background:radial-gradient(circle at 30% 107%,#fdf497 0,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%)}
+.fb .tip{position:absolute;right:72px;background:#fff;color:#111;padding:7px 13px;border-radius:8px;font-size:.85rem;font-weight:700;white-space:nowrap;opacity:0;pointer-events:none;transform:translateX(8px);transition:.3s}
+.fb:hover .tip{opacity:1;transform:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6),0 8px 22px rgba(0,0,0,.45)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0),0 8px 22px rgba(0,0,0,.45)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 8px 22px rgba(0,0,0,.45)}}
+.rv{opacity:0;transform:translateY(32px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:900px){
+ .two{grid-template-columns:1fr;gap:50px}.frame::before{inset:14px -10px -14px 10px}
+ .mosaic{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}.mosaic button:nth-child(n){grid-column:auto;grid-row:auto}.mosaic button:nth-child(1){grid-column:span 2}
+ .fg{grid-template-columns:1fr}
+ .burger{display:block}
+ nav ul{position:fixed;top:0;right:-100%;width:min(78vw,320px);height:100vh;background:#0b0907;flex-direction:column;padding:100px 30px;gap:22px;transition:.4s;box-shadow:-10px 0 40px rgba(0,0,0,.6)}
+ nav ul.open{right:0}nav a{font-size:1.1rem}
+ .burger{z-index:2}
+ section{padding:72px 0}
+ .final{background-attachment:scroll}
+ .fb{width:54px;height:54px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<div class="preview">Prévia de site — proposta criada por Renan, divulgação digital em Manaus. Este não é o site oficial da empresa.</div>
+
+<header id="hd"><div class="wrap nav">
+ <a href="#topo" class="logo">Mr <b>Chefinho</b></a>
+ <nav><ul id="menu">
+  <li><a href="#sobre">Sobre</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#galeria">Galeria</a></li>
+  <li><a href="#como">Como funciona</a></li><li><a href="#faq">Dúvidas</a></li><li><a href="#contato">Contato</a></li>
+ </ul></nav>
+ <button class="burger" id="bg" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero" id="topo">
+ <div class="hero-bg" id="hbg"></div>
+ <div class="wrap">
+  <span class="eyebrow">Barbearia · Cachoeirinha · Manaus</span>
+  <h1>Corte e barba com <em>estilo</em>, no coração da Cachoeirinha.</h1>
+  <p>Na Av. Codajás, a Barbearia Mr Chefinho é o lugar para cuidar do visual. Chame no WhatsApp e combine seu horário.</p>
+  <div class="cta">
+   <a class="btn gold" href="https://wa.me/5592981141791?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Barbearia%20Mr%20Chefinho." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+   <a class="btn ghost" href="#servicos">Ver serviços</a>
+  </div>
+ </div>
+ <div class="scroll"></div>
+</section>
+
+<section class="strip"><div class="wrap cards4">
+ <div class="hl rv"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><h3>Cachoeirinha</h3><p>Av. Codajás, 762<br>Manaus – AM</p></div>
+ <div class="hl rv"><svg viewBox="0 0 24 24"><path d="M5 4h14l-1 6a6 6 0 0 1-12 0z" transform="translate(0 0)"/><path d="M12 16v5M8 21h8"/></svg><h3>Corte e barba</h3><p>Visual alinhado do cabelo à barba</p></div>
+ <div class="hl rv"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg><h3>Atendimento no WhatsApp</h3><p>(92) 98114-1791</p></div>
+ <div class="hl rv"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Horários</h3><p>Confirme os dias e horários pelo WhatsApp</p></div>
+</div></section>
+
+<section id="sobre"><div class="wrap two">
+ <div class="frame rv"><img loading="lazy" src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1000&q=80" alt="Barbeiro fazendo acabamento com máquina"></div>
+ <div class="about rv">
+  <span class="eyebrow">Sobre a barbearia</span>
+  <h2>Um espaço para sair de cabeça erguida.</h2>
+  <p>A Barbearia Mr Chefinho fica na Avenida Codajás, na Cachoeirinha, em Manaus. É um lugar pensado para quem quer manter o cabelo e a barba sempre em dia, com atendimento direto e sem enrolação.</p>
+  <p>O contato é simples: você chama no WhatsApp, combina o horário e vai na hora marcada. Sem fila de espera na dúvida.</p>
+  <a class="btn gold" href="#contato">Como chegar</a>
+ </div>
+</div></section>
+
+<section id="servicos" style="background:var(--bg2)"><div class="wrap">
+ <span class="eyebrow rv">Serviços</span>
+ <h2 class="rv">O que você encontra numa barbearia de verdade.</h2>
+ <p class="lead rv">Alguns dos serviços típicos de barbearia. Pergunte pelo WhatsApp quais estão disponíveis e como funciona cada um.</p>
+ <div class="tabs rv" id="tabs">
+  <button class="tab on" data-f="all">Todos</button><button class="tab" data-f="cabelo">Cabelo</button><button class="tab" data-f="barba">Barba</button>
+ </div>
+ <div class="grid">
+  <article class="svc rv" data-c="cabelo"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=700&q=80" alt="Corte de cabelo masculino"></div><div class="t"><h3>Corte masculino</h3><p>Do clássico ao degradê, na máquina ou na tesoura.</p></div></article>
+  <article class="svc rv" data-c="barba"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1532710093739-9470acff878f?w=700&q=80" alt="Barba sendo feita com pincel"></div><div class="t"><h3>Barba</h3><p>Barba desenhada e aparada, com acabamento limpo.</p></div></article>
+  <article class="svc rv" data-c="barba"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=700&q=80" alt="Barbeiro aparando barba com tesoura"></div><div class="t"><h3>Acabamento na navalha</h3><p>Contornos precisos para realçar o corte e a barba.</p></div></article>
+  <article class="svc rv" data-c="cabelo"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=700&q=80" alt="Corte com degradê"></div><div class="t"><h3>Degradê e desenhos</h3><p>Transições suaves e detalhes de acordo com o seu estilo.</p></div></article>
+ </div>
+ <p class="note rv">Serviços e valores: consulte diretamente pelo WhatsApp.</p>
+</div></section>
+
+<section id="galeria"><div class="wrap">
+ <span class="eyebrow rv">Galeria</span>
+ <h2 class="rv">O universo da barbearia.</h2>
+ <p class="lead rv" style="margin-bottom:34px">Imagens ilustrativas do estilo de atendimento de uma barbearia.</p>
+ <div class="mosaic" id="mos">
+  <button class="rv"><img loading="lazy" src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1200&q=80" alt="Interior de barbearia"></button>
+  <button class="rv"><img loading="lazy" src="https://images.unsplash.com/photo-1567894340315-735d7c361db0?w=800&q=80" alt="Barbeiro e cliente"></button>
+  <button class="rv"><img loading="lazy" src="https://images.unsplash.com/photo-1596728325488-58c87691e9af?w=800&q=80" alt="Cliente na barbearia"></button>
+  <button class="rv"><img loading="lazy" src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?w=800&q=80" alt="Barba com navalha"></button>
+  <button class="rv"><img loading="lazy" src="https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?w=800&q=80" alt="Corte com máquina"></button>
+  <button class="rv"><img loading="lazy" src="https://images.unsplash.com/photo-1622287162716-f311baa1a2b8?w=1200&q=80" alt="Ferramentas de barbeiro"></button>
+  <button class="rv"><img loading="lazy" src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1200&q=80" alt="Acabamento de cabelo"></button>
+ </div>
+</div></section>
+
+<section id="como" style="background:var(--bg2)"><div class="wrap">
+ <span class="eyebrow rv">Como funciona</span>
+ <h2 class="rv">Do WhatsApp à cadeira em três passos.</h2>
+ <div class="steps" style="margin-top:36px">
+  <div class="step rv"><h3>Chame no WhatsApp</h3><p>Mande uma mensagem para (92) 98114-1791 dizendo o que você quer fazer.</p></div>
+  <div class="step rv"><h3>Combine o horário</h3><p>Confirme dia e hora disponíveis e tire suas dúvidas sobre os serviços.</p></div>
+  <div class="step rv"><h3>Venha até a Cachoeirinha</h3><p>Av. Codajás, 762. Chegue e cuide do visual.</p></div>
+ </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+ <div style="text-align:center"><span class="eyebrow rv">Dúvidas</span><h2 class="rv">Perguntas frequentes</h2></div>
+ <div class="faq rv" id="faq-l">
+  <div class="q"><button>Como faço para agendar?</button><div class="a"><p>Chame a barbearia pelo WhatsApp no (92) 98114-1791 e combine o melhor horário.</p></div></div>
+  <div class="q"><button>Onde fica a barbearia?</button><div class="a"><p>Avenida Codajás, 762, bairro Cachoeirinha, Manaus – AM, CEP 69065-130.</p></div></div>
+  <div class="q"><button>Qual o horário de funcionamento?</button><div class="a"><p>Os horários podem mudar. Confirme os dias e horários de atendimento direto pelo WhatsApp.</p></div></div>
+  <div class="q"><button>Quais serviços estão disponíveis e quanto custam?</button><div class="a"><p>Para saber os serviços do momento e os valores, mande uma mensagem pelo WhatsApp.</p></div></div>
+  <div class="q"><button>Quais as formas de contato?</button><div class="a"><p>O contato principal é o WhatsApp (92) 98114-1791. Você também pode usar o botão de rota para chegar até a barbearia.</p></div></div>
+ </div>
+</div></section>
+
+<section id="contato" style="background:var(--bg2)"><div class="wrap two">
+ <div class="info rv">
+  <span class="eyebrow">Localização e contato</span>
+  <h2>Venha nos visitar.</h2>
+  <p><strong>Endereço:</strong><br>Av. Codajás, 762 – Cachoeirinha<br>Manaus – AM, 69065-130</p>
+  <p><strong>WhatsApp:</strong><br>(92) 98114-1791</p>
+  <p><strong>Horário:</strong><br>Consulte pelo WhatsApp</p>
+  <div class="cta" style="margin-top:24px">
+   <a class="btn gold" href="https://wa.me/5592981141791?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Barbearia%20Mr%20Chefinho." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+   <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=Av.+Codaj%C3%A1s,+762,+Cachoeirinha,+Manaus+-+AM" target="_blank" rel="noopener">Traçar rota</a>
+  </div>
+ </div>
+ <div class="map rv"><iframe title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Av.+Codaj%C3%A1s,+762,+Cachoeirinha,+Manaus+-+AM&output=embed"></iframe></div>
+</div></section>
+
+<section class="final"><div class="wrap">
+ <h2 class="rv">Seu próximo corte começa com uma mensagem.</h2>
+ <p class="rv">Chame no WhatsApp e reserve o seu horário na Mr Chefinho.</p>
+ <a class="btn gold rv" href="https://wa.me/5592981141791?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Barbearia%20Mr%20Chefinho." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+</div></section>
+
+<footer><div class="wrap">
+ <div class="fg">
+  <div><div class="logo" style="margin-bottom:12px">Mr <b>Chefinho</b></div><p style="color:var(--muted);font-size:.93rem">Barbearia na Cachoeirinha, Manaus.</p></div>
+  <div><h4>Links</h4><ul><li><a href="#sobre">Sobre</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#faq">Dúvidas</a></li></ul></div>
+  <div><h4>Contato</h4><ul><li>Av. Codajás, 762 – Cachoeirinha</li><li>Manaus – AM</li><li><a href="https://wa.me/5592981141791" target="_blank" rel="noopener">(92) 98114-1791</a></li></ul></div>
+ </div>
+ <div class="pv-note">Prévia de site — proposta criada por Renan, divulgação digital em Manaus. Este não é o site oficial da empresa.</div>
+</div></footer>
+
+<div class="float">
+ <a class="fb wa" href="https://wa.me/5592981141791?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Barbearia%20Mr%20Chefinho." target="_blank" rel="noopener" aria-label="WhatsApp"><span class="tip">Fale conosco</span>
+  <svg viewBox="0 0 32 32"><path d="M16.003 3C8.83 3 3 8.83 3 16c0 2.29.6 4.52 1.74 6.49L3 29l6.7-1.71A12.95 12.95 0 0 0 16 29c7.17 0 13-5.83 13-13S23.17 3 16.003 3zm0 23.7c-1.95 0-3.86-.53-5.53-1.52l-.4-.24-3.97 1.01 1.06-3.87-.26-.4A10.66 10.66 0 0 1 5.3 16C5.3 10.1 10.1 5.3 16 5.3S26.7 10.1 26.7 16 21.9 26.7 16 26.7zm5.86-7.98c-.32-.16-1.9-.94-2.2-1.04-.29-.11-.5-.16-.72.16-.21.32-.83 1.04-1.01 1.26-.19.21-.37.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.5.14-.66.14-.14.32-.37.48-.56.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.72-1.74-.99-2.38-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.15 3.09 1.31 3.3c.16.21 2.26 3.45 5.47 4.84.76.33 1.36.53 1.82.68.77.24 1.46.21 2.01.13.61-.09 1.9-.78 2.16-1.53.27-.75.27-1.39.19-1.53-.08-.13-.29-.21-.61-.37z"/></svg></a>
+</div>
+
+<div class="lb" id="lb"><button class="x" aria-label="Fechar">&times;</button><button class="pv" aria-label="Anterior">&#8249;</button><img alt=""><button class="nx" aria-label="Próxima">&#8250;</button></div>
+
+<script>
+(function(){
+ var hd=document.getElementById('hd'),pg=document.getElementById('prog'),hb=document.getElementById('hbg'),red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ function onS(){var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;pg.style.width=(h>0?y/h*100:0)+'%';hd.classList.toggle('solid',y>40);if(!red&&y<innerHeight)hb.style.transform='translateY('+(y*.3)+'px)'}
+ addEventListener('scroll',onS,{passive:true});onS();
+ var bg=document.getElementById('bg'),mn=document.getElementById('menu');
+ bg.onclick=function(){bg.classList.toggle('open');mn.classList.toggle('open')};
+ mn.querySelectorAll('a').forEach(function(a){a.onclick=function(){bg.classList.remove('open');mn.classList.remove('open')}});
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var sib=[].indexOf.call(e.target.parentNode.children,e.target);e.target.style.transitionDelay=Math.min(sib%4,3)*90+'ms';e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+ document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+ document.querySelectorAll('.tab').forEach(function(t){t.onclick=function(){document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on')});t.classList.add('on');document.querySelectorAll('.svc').forEach(function(s){s.classList.toggle('hide',t.dataset.f!=='all'&&s.dataset.c!==t.dataset.f)})}});
+ document.querySelectorAll('.q').forEach(function(q){q.querySelector('button').onclick=function(){var open=q.classList.contains('open');document.querySelectorAll('.q').forEach(function(o){o.classList.remove('open');o.querySelector('.a').style.maxHeight=0});if(!open){q.classList.add('open');var a=q.querySelector('.a');a.style.maxHeight=a.scrollHeight+'px'}}});
+ var lb=document.getElementById('lb'),li=lb.querySelector('img'),imgs=[].slice.call(document.querySelectorAll('#mos img')),ci=0;
+ function show(i){ci=(i+imgs.length)%imgs.length;li.src=imgs[ci].src.replace(/w=\d+/,'w=1800');li.alt=imgs[ci].alt}
+ imgs.forEach(function(im,i){im.parentNode.onclick=function(){show(i);lb.classList.add('open')}});
+ lb.querySelector('.x').onclick=function(){lb.classList.remove('open')};
+ lb.querySelector('.pv').onclick=function(){show(ci-1)};lb.querySelector('.nx').onclick=function(){show(ci+1)};
+ lb.onclick=function(e){if(e.target===lb)lb.classList.remove('open')};
+ addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return;if(e.key==='Escape')lb.classList.remove('open');if(e.key==='ArrowLeft')show(ci-1);if(e.key==='ArrowRight')show(ci+1)});
+})();
+</script>
+</body>
+</html>
