@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f8f4ee">
+<title>Le Beautyque Beauty Studio — Manaus</title>
+<meta name="description" content="Le Beautyque Beauty Studio, salão de beleza na Rua Rio Purus, em Nossa Senhora das Graças, Manaus. Contato pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f8f4ee;--bg2:#eee6db;--ink:#241f1b;--muted:#6f655c;--rose:#9c8566;--rose-d:#6f5a3f;
+  --gold:#a67c52;--gold-l:#e6cfa6;--line:#e4d9ca;--white:#fff;
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Inter',system-ui,sans-serif;
+  --shadow:0 18px 50px -20px rgba(70,50,30,.28);--ease:cubic-bezier(.22,.8,.24,1);
+  --band:34px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.7;font-weight:400;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--rose));z-index:200}
+.band{background:#241f1b;color:#e8dcd4;font-size:12px;text-align:center;padding:8px 14px;line-height:1.4;position:relative;z-index:60}
+/* header */
+header.nav{position:fixed;top:var(--band);left:0;right:0;z-index:100;transition:background .4s,box-shadow .4s,top .3s,padding .3s;padding:18px 0}
+header.nav.scrolled{top:0;background:rgba(248,244,238,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line);padding:10px 0}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:var(--serif);font-size:30px;font-weight:500;text-decoration:none;color:#fff;letter-spacing:.04em;line-height:1;transition:color .3s}
+.logo b{font-weight:600;color:var(--gold-l);font-style:italic}
+.nav.scrolled .logo{color:var(--ink)}.nav.scrolled .logo b{color:var(--gold)}
+.menu{display:flex;gap:30px;align-items:center;list-style:none}
+.menu a{text-decoration:none;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#fff;position:relative;padding:6px 0;transition:color .3s}
+.nav.scrolled .menu a{color:var(--ink)}
+.menu a:not(.cta)::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease)}
+.menu a:not(.cta):hover::after{transform:scaleX(1)}
+.menu a.cta{background:var(--gold);color:#fff!important;padding:10px 22px;border-radius:999px;transition:transform .3s,background .3s}
+.menu a.cta:hover{background:var(--rose-d);transform:translateY(-2px)}
+.burger{display:none;width:44px;height:44px;border:0;background:none;cursor:pointer;position:relative;z-index:120}
+.burger span{position:absolute;left:10px;right:10px;height:2px;background:#fff;border-radius:2px;transition:transform .4s var(--ease),opacity .3s,top .4s var(--ease),background .3s}
+.burger span:nth-child(1){top:14px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:28px}
+.nav.scrolled .burger span,.nav.open .burger span{background:var(--ink)}
+.nav.open .burger span:nth-child(1){top:21px;transform:rotate(45deg)}
+.nav.open .burger span:nth-child(2){opacity:0}
+.nav.open .burger span:nth-child(3){top:21px;transform:rotate(-45deg)}
+@media(max-width:860px){
+  .burger{display:block}
+  .menu{position:fixed;inset:0;background:var(--bg);flex-direction:column;justify-content:center;gap:26px;opacity:0;visibility:hidden;transform:translateY(-14px);transition:opacity .4s,transform .5s var(--ease),visibility .4s}
+  .nav.open .menu{opacity:1;visibility:visible;transform:none}
+  .menu a{color:var(--ink);font-family:var(--serif);font-size:30px;text-transform:none;letter-spacing:.02em}
+  .menu a.cta{font-family:var(--sans);font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+  .nav.open .logo{color:var(--ink);position:relative;z-index:120}.nav.open .logo b{color:var(--gold)}
+}
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;color:#fff;overflow:hidden;padding:150px 0 110px}
+.hero-bg{position:absolute;inset:-8% 0;background:url('https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=1600&q=80') center/cover;will-change:transform}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(36,28,22,.62) 0%,rgba(36,28,22,.45) 50%,rgba(36,28,22,.78) 100%)}
+.hero .wrap{position:relative;z-index:2}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold-l);display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:"";width:38px;height:1px;background:var(--gold-l)}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(52px,10vw,120px);line-height:.98;margin:20px 0 22px;letter-spacing:-.01em}
+.hero h1 .l{display:block;overflow:hidden}
+.hero h1 .l span{display:inline-block;transform:translateY(105%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .l:nth-child(2) span{animation-delay:.18s;font-style:italic;color:var(--gold-l)}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:34em;font-size:clamp(16px,2vw,20px);font-weight:300;color:#f1e6df;opacity:0;animation:fade 1s .7s forwards}
+.hero .btns{margin-top:36px;display:flex;gap:14px;flex-wrap:wrap;opacity:0;animation:fade 1s .95s forwards}
+@keyframes fade{to{opacity:1}}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;padding:16px 30px;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:transform .35s var(--ease),background .3s,color .3s,box-shadow .3s,border-color .3s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-gold{background:var(--gold);color:#fff;box-shadow:0 12px 30px -12px rgba(166,124,82,.8)}
+.btn-gold:hover{background:var(--rose-d);transform:translateY(-3px)}
+.btn-ghost{border-color:rgba(255,255,255,.65);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--ink);transform:translateY(-3px)}
+.btn-dark{border-color:var(--ink);color:var(--ink)}
+.btn-dark:hover{background:var(--ink);color:#fff;transform:translateY(-3px)}
+.scroll-ind{position:absolute;left:50%;bottom:26px;z-index:2;transform:translateX(-50%);width:26px;height:44px;border:1.5px solid rgba(255,255,255,.7);border-radius:20px;opacity:0;animation:fade 1s 1.4s forwards}
+.scroll-ind::after{content:"";position:absolute;left:50%;top:8px;width:3px;height:8px;margin-left:-1.5px;border-radius:2px;background:#fff;animation:wheel 1.8s infinite}
+@keyframes wheel{0%{opacity:1;transform:translateY(0)}80%{opacity:0;transform:translateY(16px)}100%{opacity:0}}
+/* highlights */
+.highlights{position:relative;z-index:5;margin-top:-56px}
+.hl-grid{display:grid;grid-template-columns:repeat(4,1fr);background:var(--white);border-radius:6px;box-shadow:var(--shadow);overflow:hidden}
+.hl{padding:30px 24px;display:flex;gap:16px;align-items:flex-start;text-decoration:none;border-right:1px solid var(--line);transition:background .3s}
+.hl:last-child{border-right:0}
+.hl:hover{background:var(--bg)}
+.hl svg{width:30px;height:30px;flex:none;color:var(--gold)}
+.hl h3{font-family:var(--serif);font-size:21px;font-weight:600;line-height:1.2;margin-bottom:4px}
+.hl p{font-size:13.5px;color:var(--muted);line-height:1.5}
+@media(max-width:900px){.hl-grid{grid-template-columns:1fr 1fr}.hl:nth-child(2){border-right:0}.hl:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:520px){.hl-grid{grid-template-columns:1fr}.hl{border-right:0;border-bottom:1px solid var(--line);padding:22px}.hl:last-child{border-bottom:0}}
+/* sections */
+section{padding:110px 0}
+@media(max-width:700px){section{padding:76px 0}}
+.kicker{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;display:block}
+h2.title{font-family:var(--serif);font-weight:500;font-size:clamp(36px,5.5vw,60px);line-height:1.08;margin-bottom:20px}
+h2.title em{color:var(--rose-d);font-style:italic}
+.sub{color:var(--muted);max-width:38em;font-size:17px}
+.center{text-align:center}.center .sub{margin:0 auto}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.frame{position:relative;padding:0 0 28px 28px}
+.frame::before{content:"";position:absolute;left:0;bottom:0;width:78%;height:82%;border:1px solid var(--gold);border-radius:4px}
+.frame img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;box-shadow:var(--shadow)}
+.about p{color:var(--muted);margin-bottom:16px;font-size:16.5px}
+.about .btn{margin-top:14px}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:44px}}
+/* services */
+.services{background:var(--bg2)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px}
+.card{background:var(--white);border-radius:6px;overflow:hidden;box-shadow:0 8px 30px -18px rgba(70,50,30,.35);transition:transform .5s var(--ease),box-shadow .5s}
+.card:hover{transform:translateY(-10px);box-shadow:var(--shadow)}
+.card .img{aspect-ratio:4/3;overflow:hidden}
+.card .img img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.card:hover .img img{transform:scale(1.09)}
+.card .body{padding:26px 26px 30px}
+.card h3{font-family:var(--serif);font-size:27px;font-weight:600;line-height:1.1;margin-bottom:8px}
+.card p{font-size:15px;color:var(--muted)}
+.note{margin-top:44px;text-align:center;color:var(--muted);font-size:15px}
+.note a{color:var(--rose-d);font-weight:500}
+@media(max-width:960px){.cards{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.cards{grid-template-columns:1fr}}
+/* gallery */
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:14px;margin-top:52px}
+.mosaic button{border:0;padding:0;background:none;overflow:hidden;border-radius:4px;cursor:zoom-in;position:relative}
+.mosaic button::after{content:"";position:absolute;inset:0;background:rgba(43,34,32,0);transition:background .4s}
+.mosaic button:hover::after{background:rgba(43,34,32,.22)}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.mosaic button:hover img{transform:scale(1.08)}
+.mosaic .w2{grid-column:span 2}.mosaic .h2{grid-row:span 2}
+@media(max-width:800px){.mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:160px}}
+.lb{position:fixed;inset:0;background:rgba(24,16,14,.95);z-index:300;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.lb.on{opacity:1;visibility:visible}
+.lb img{max-width:90vw;max-height:84vh;border-radius:3px;box-shadow:0 20px 80px rgba(0,0,0,.6);transform:scale(.96);transition:transform .45s var(--ease)}
+.lb.on img{transform:none}
+.lb button{position:absolute;border:0;background:rgba(255,255,255,.12);color:#fff;width:50px;height:50px;border-radius:50%;cursor:pointer;display:grid;place-items:center;transition:background .3s}
+.lb button:hover{background:rgba(255,255,255,.28)}
+.lb svg{width:22px;height:22px}
+.lb .x{top:18px;right:18px}.lb .pv{left:18px;top:50%;margin-top:-25px}.lb .nx{right:18px;top:50%;margin-top:-25px}
+.lb .count{position:absolute;bottom:20px;left:0;right:0;text-align:center;color:#d8c9c0;font-size:13px;letter-spacing:.15em}
+@media(max-width:600px){.lb .pv{left:8px}.lb .nx{right:8px}.lb button{width:42px;height:42px}}
+/* steps */
+.steps{background:var(--ink);color:#fff;position:relative}
+.steps .kicker{color:var(--gold-l)}.steps .sub{color:#cdbfb7}
+.steps h2.title em{color:var(--gold-l)}
+.step-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:64px;counter-reset:s}
+.step{position:relative;padding-top:12px}
+.step .n{font-family:var(--serif);font-size:96px;line-height:1;color:transparent;-webkit-text-stroke:1px var(--gold);font-weight:500;display:block;margin-bottom:10px;transition:color .5s}
+.step:hover .n{color:var(--gold)}
+.step h3{font-family:var(--serif);font-size:30px;font-weight:500;margin-bottom:8px}
+.step p{color:#cdbfb7;font-size:15.5px}
+.step::after{content:"";position:absolute;top:60px;left:110px;right:-30px;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+.step:last-child::after{display:none}
+@media(max-width:860px){.step-grid{grid-template-columns:1fr;gap:34px}.step::after{display:none}.step .n{font-size:72px}}
+/* faq */
+.faq-list{max-width:780px;margin:52px auto 0}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;background:none;border:0;text-align:left;font-family:var(--serif);font-size:24px;font-weight:500;color:var(--ink);padding:24px 0;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;line-height:1.25}
+.faq-q .pm{width:30px;height:30px;flex:none;border:1px solid var(--gold);border-radius:50%;position:relative;transition:background .3s,transform .4s var(--ease)}
+.faq-q .pm::before,.faq-q .pm::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.5px;background:var(--gold);margin:-.75px 0 0 -5.5px;transition:transform .4s var(--ease),background .3s}
+.faq-q .pm::after{transform:rotate(90deg)}
+.faq-item.open .pm{background:var(--gold);transform:rotate(180deg)}
+.faq-item.open .pm::before,.faq-item.open .pm::after{background:#fff}
+.faq-item.open .pm::after{transform:rotate(0)}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.faq-a>div{overflow:hidden}
+.faq-item.open .faq-a{grid-template-rows:1fr}
+.faq-a p{color:var(--muted);padding:0 50px 26px 0;font-size:16px}
+.faq-a a{color:var(--rose-d);font-weight:500}
+/* location */
+.loc{background:var(--bg2)}
+.loc-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:60px;align-items:center}
+.info{list-style:none;margin:30px 0}
+.info li{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.info svg{width:22px;height:22px;color:var(--gold);flex:none;margin-top:3px}
+.info b{display:block;font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.2}
+.info span,.info a{color:var(--muted);font-size:15px}
+.info a{text-decoration:none}.info a:hover{color:var(--rose-d)}
+.loc .btns{display:flex;gap:12px;flex-wrap:wrap}
+.map{border-radius:6px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3.2;background:var(--line)}
+.map iframe{width:100%;height:100%;border:0;display:block}
+@media(max-width:900px){.loc-grid{grid-template-columns:1fr;gap:40px}}
+/* final cta */
+.final{position:relative;color:#fff;text-align:center;overflow:hidden;padding:130px 0}
+.final-bg{position:absolute;inset:-10% 0;background:url('https://images.unsplash.com/photo-1600948836101-f9ffda59d250?w=1600&q=80') center/cover;will-change:transform}
+.final::before{content:"";position:absolute;inset:0;background:rgba(36,28,22,.72);z-index:1}
+.final .wrap{position:relative;z-index:2}
+.final h2{font-family:var(--serif);font-weight:500;font-size:clamp(38px,6.5vw,76px);line-height:1.05;margin-bottom:18px}
+.final h2 em{color:var(--gold-l)}
+.final p{max-width:34em;margin:0 auto 34px;color:#eadfd8;font-weight:300;font-size:18px}
+/* footer */
+footer{background:#1a1613;color:#bfb0a8;padding:70px 0 30px}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px}
+footer .logo{color:#fff;font-size:32px;display:inline-block;margin-bottom:12px}footer .logo b{color:var(--gold-l)}
+footer h4{font-family:var(--serif);color:#fff;font-size:21px;font-weight:500;margin-bottom:14px}
+footer ul{list-style:none}footer li{margin-bottom:8px;font-size:14.5px}
+footer a{text-decoration:none;transition:color .3s}footer a:hover{color:var(--gold-l)}
+.soc{display:flex;gap:12px;margin-top:20px}
+.soc a{width:42px;height:42px;border-radius:50%;border:1px solid #4a3d38;display:grid;place-items:center;transition:background .3s,transform .3s,border-color .3s}
+.soc a:hover{background:var(--gold);border-color:var(--gold);color:#fff;transform:translateY(-3px)}
+.soc svg{width:19px;height:19px}
+.copy{margin-top:46px;padding-top:22px;border-top:1px solid #3a2f2b;font-size:12.5px;line-height:1.6;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){.f-grid{grid-template-columns:1fr;gap:34px}}
+/* floating */
+.float{position:fixed;right:16px;bottom:16px;z-index:150;display:flex;flex-direction:column;gap:12px;align-items:center}
+.fb{position:relative;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;color:#fff;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.28);transition:transform .35s var(--ease)}
+.fb:hover{transform:scale(1.12)}
+.fb svg{width:32px;height:32px}
+.fb.wa{background:#25D366;order:2;animation:pulse 2.4s infinite}
+.fb.ig{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%);order:1;width:54px;height:54px}
+.fb.ig svg{width:28px;height:28px}
+.fb .tip{position:absolute;right:calc(100% + 12px);top:50%;transform:translate(8px,-50%);background:var(--ink);color:#fff;font-size:13px;white-space:nowrap;padding:7px 13px;border-radius:6px;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
+.fb:hover .tip,.fb:focus-visible .tip{opacity:1;transform:translate(0,-50%)}
+@keyframes pulse{0%{box-shadow:0 8px 22px rgba(0,0,0,.28),0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 8px 22px rgba(0,0,0,.28),0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 8px 22px rgba(0,0,0,.28),0 0 0 0 rgba(37,211,102,0)}}
+@media(max-width:600px){.float{right:12px;bottom:12px}.fb{width:56px;height:56px}.fb.ig{width:48px;height:48px}.fb .tip{display:none}body{padding-bottom:0}footer{padding-bottom:110px}}
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}
+  .rv{opacity:1;transform:none}
+  .hero h1 .l span{transform:none}.hero p.lead,.hero .btns,.scroll-ind{opacity:1}
+}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="band">Prévia de site — proposta criada por Renan, divulgação digital em Manaus. Este não é o site oficial da empresa.</div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#topo" class="logo">Le <b>Beautyque</b></a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#galeria">Galeria</a></li>
+      <li><a href="#como">Como funciona</a></li>
+      <li><a href="#duvidas">Dúvidas</a></li>
+      <li><a href="#local">Localização</a></li>
+      <li><a class="cta" href="https://wa.me/5592984090466?text=Ol%C3%A1%2C%20Le%20Beautyque%20Beauty%20Studio" target="_blank" rel="noopener">Agendar</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="topo">
+<section class="hero" style="padding-bottom:110px">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="wrap">
+    <span class="eyebrow">Beauty studio · Nossa Senhora das Graças, Manaus</span>
+    <h1 aria-label="Le Beautyque, seu momento de beleza"><span class="l"><span>Le Beautyque</span></span><span class="l"><span>seu momento de beleza</span></span></h1>
+    <p class="lead">Um beauty studio para cuidar de você, na Rua Rio Purus, em Nossa Senhora das Graças. Chame no WhatsApp e combine o melhor momento.</p>
+    <div class="btns">
+      <a class="btn btn-gold" href="https://wa.me/5592984090466?text=Ol%C3%A1%2C%20Le%20Beautyque%20Beauty%20Studio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.2-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.21 4.24-9.45 9.46-9.45 2.52 0 4.9.99 6.68 2.77a9.4 9.4 0 0 1 2.76 6.69c0 5.21-4.24 9.45-9.42 9.45zM20.52 3.45A11.4 11.4 0 0 0 12.05 0C5.73 0 .59 5.14.59 11.46c0 2.02.53 3.99 1.53 5.73L.5 23.5l6.46-1.69a11.44 11.44 0 0 0 5.09 1.2h.01c6.32 0 11.46-5.14 11.46-11.46 0-3.06-1.19-5.94-3.36-8.1z"/></svg>Agendar pelo WhatsApp</a>
+      <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
+    </div>
+  </div>
+  <a class="scroll-ind" href="#sobre" aria-label="Rolar para baixo"></a>
+</section>
+
+<div class="highlights"><div class="wrap">
+  <div class="hl-grid">
+    <a class="hl rv" href="#local"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><h3>Nossa Senhora das Graças</h3><p>R. Rio Purus, 259, Manaus</p></div></a>
+    <a class="hl rv" style="--d:.1s" href="#como"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/></svg><div><h3>Agendamento</h3><p>Combine pelo WhatsApp</p></div></a>
+    <a class="hl rv" style="--d:.2s" href="https://wa.me/5592984090466?text=Ol%C3%A1%2C%20Le%20Beautyque%20Beauty%20Studio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.9 7L4 20l1.5-4A8 8 0 1 1 20 11.5z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 .5c-.8-.4-1.6-1.2-2-2l.5-1-1-2z"/></svg><div><h3>WhatsApp</h3><p>(92) 98409-0466</p></div></a>
+    <a class="hl rv" style="--d:.3s" href="#local"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><h3>Horário</h3><p>Confirmado pelo WhatsApp</p></div></a>
+  </div>
+</div></div>
+
+<section class="about" id="sobre">
+  <div class="wrap about-grid">
+    <div class="frame rv"><img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=1600&q=80" alt="Ambiente claro de salão de beleza com cadeiras e espelhos" loading="lazy"></div>
+    <div class="rv" style="--d:.15s">
+      <span class="kicker">Sobre o Le Beautyque</span>
+      <h2 class="title">Cuidado com você, <em>sem pressa</em></h2>
+      <p>O Le Beautyque Beauty Studio é um salão de beleza em Nossa Senhora das Graças, na Rua Rio Purus, número 259, em Manaus. Um espaço pensado para quem quer cuidar da beleza com calma e atenção.</p>
+      <p>Para conhecer os serviços, tirar dúvidas ou reservar um horário, a conversa começa pelo WhatsApp, de forma simples e direta.</p>
+      <a class="btn btn-dark" href="#servicos">Conhecer os serviços</a>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="servicos">
+  <div class="wrap">
+    <div class="center rv"><span class="kicker">Serviços</span>
+    <h2 class="title">O que você pode <em>encontrar</em></h2>
+    <p class="sub">Serviços típicos de salão de beleza. A lista completa e atualizada é confirmada com a equipe pelo WhatsApp.</p></div>
+    <div class="cards">
+      <article class="card rv"><div class="img"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=1600&q=80" alt="Profissional secando e modelando o cabelo de uma cliente" loading="lazy"></div><div class="body"><h3>Cabelo</h3><p>Cortes, escova, penteados e modelagem para o dia a dia ou para ocasiões especiais.</p></div></article>
+      <article class="card rv" style="--d:.1s"><div class="img"><img src="https://images.unsplash.com/photo-1470259078422-826894b933aa?w=1600&q=80" alt="Mulher com cabelo de coloração rosa em movimento" loading="lazy"></div><div class="body"><h3>Coloração</h3><p>Mudança de cor, retoques e cuidados para manter o tom bonito e o fio saudável.</p></div></article>
+      <article class="card rv" style="--d:.2s"><div class="img"><img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=1600&q=80" alt="Lavatório de salão durante cuidado capilar" loading="lazy"></div><div class="body"><h3>Tratamentos capilares</h3><p>Hidratação e cuidados para devolver brilho, maciez e vitalidade aos fios.</p></div></article>
+      <article class="card rv"><div class="img"><img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=1600&q=80" alt="Unhas com esmalte vermelho" loading="lazy"></div><div class="body"><h3>Manicure e pedicure</h3><p>Cuidado e esmaltação das unhas das mãos e dos pés, com capricho nos detalhes.</p></div></article>
+      <article class="card rv" style="--d:.1s"><div class="img"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=1600&q=80" alt="Maquiagem de olhos e batom em close" loading="lazy"></div><div class="body"><h3>Sobrancelhas e make</h3><p>Design de sobrancelhas e maquiagem para realçar o seu olhar e a sua expressão.</p></div></article>
+      <article class="card rv" style="--d:.2s"><div class="img"><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=1600&q=80" alt="Secador e escova em atendimento no salão" loading="lazy"></div><div class="body"><h3>Finalização e eventos</h3><p>Penteados e finalizações para festas, formaturas e momentos que pedem algo especial.</p></div></article>
+    </div>
+    <p class="note rv">Não encontrou o que procura? <a href="https://wa.me/5592984090466?text=Ol%C3%A1%2C%20Le%20Beautyque%20Beauty%20Studio.%20Gostaria%20de%20saber%20quais%20servi%C3%A7os%20voc%C3%AAs%20oferecem." target="_blank" rel="noopener">Pergunte pelo WhatsApp</a> e confirme tudo com a equipe.</p>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="wrap">
+    <div class="center rv"><span class="kicker">Galeria</span>
+    <h2 class="title">Inspirações de <em>beleza</em></h2>
+    <p class="sub">Imagens ilustrativas desta prévia. Toque para ampliar.</p></div>
+    <div class="mosaic" id="mosaic">
+      <button class="w2 h2 rv" data-i="0"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1600&q=80" alt="Interior de salão de beleza com cadeiras e bancadas" loading="lazy"></button>
+      <button class="rv" style="--d:.08s" data-i="1"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=1600&q=80" alt="Unhas decoradas em tons escuros" loading="lazy"></button>
+      <button class="rv" style="--d:.16s" data-i="2"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1600&q=80" alt="Cabelo ondulado castanho" loading="lazy"></button>
+      <button class="w2 rv" data-i="3"><img src="https://images.unsplash.com/photo-1559599101-f09722fb4948?w=1600&q=80" alt="Duas profissionais sorrindo com tesoura" loading="lazy"></button>
+      <button class="rv" data-i="4"><img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=1600&q=80" alt="Modelador de cachos em cabelo castanho" loading="lazy"></button>
+      <button class="h2 rv" style="--d:.08s" data-i="5"><img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=1600&q=80" alt="Pincéis de maquiagem em um suporte" loading="lazy"></button>
+      <button class="w2 rv" data-i="6"><img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?w=1600&q=80" alt="Salão moderno com espelhos redondos e paredes escuras" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<section class="steps" id="como">
+  <div class="wrap">
+    <div class="rv"><span class="kicker">Como funciona</span>
+    <h2 class="title">Agendar é <em>simples</em></h2>
+    <p class="sub">Três passos, sem complicação.</p></div>
+    <div class="step-grid">
+      <div class="step rv"><span class="n">01</span><h3>Escolha o serviço</h3><p>Veja o que você quer fazer: cabelo, unhas, sobrancelhas ou outro cuidado.</p></div>
+      <div class="step rv" style="--d:.15s"><span class="n">02</span><h3>Chame no WhatsApp</h3><p>Envie uma mensagem para a equipe do Le Beautyque e tire suas dúvidas.</p></div>
+      <div class="step rv" style="--d:.3s"><span class="n">03</span><h3>Agende o horário</h3><p>Combine o dia e a hora que ficam melhores para você e aproveite o atendimento.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="duvidas">
+  <div class="wrap">
+    <div class="center rv"><span class="kicker">Perguntas frequentes</span>
+    <h2 class="title">Tire suas <em>dúvidas</em></h2></div>
+    <div class="faq-list rv" id="faq">
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Onde fica o Le Beautyque Beauty Studio?<span class="pm"></span></button><div class="faq-a"><div><p>Na R. Rio Purus, 259, no bairro Nossa Senhora das Graças, em Manaus, Amazonas. Use o botão de rota na seção de localização.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Como faço para agendar?<span class="pm"></span></button><div class="faq-a"><div><p>Para agendar, basta chamar no <a href="https://wa.me/5592984090466?text=Ol%C3%A1%2C%20Le%20Beautyque%20Beauty%20Studio" target="_blank" rel="noopener">WhatsApp</a>, dizer o serviço que deseja e combinar o dia e o horário com a equipe.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Quais são os serviços e os valores?<span class="pm"></span></button><div class="faq-a"><div><p>Os serviços disponíveis e os valores são confirmados diretamente com a equipe. Envie uma mensagem pelo WhatsApp e peça as informações atualizadas.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Qual é o horário de funcionamento?<span class="pm"></span></button><div class="faq-a"><div><p>Os horários são confirmados pelo WhatsApp, para garantir a informação mais atual.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Posso tirar dúvidas antes de ir?<span class="pm"></span></button><div class="faq-a"><div><p>Pode sim. Mande uma mensagem pelo <a href="https://wa.me/5592984090466?text=Ol%C3%A1%2C%20Le%20Beautyque%20Beauty%20Studio" target="_blank" rel="noopener">WhatsApp</a> e converse com a equipe antes de combinar o horário.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="loc" id="local">
+  <div class="wrap loc-grid">
+    <div class="rv">
+      <span class="kicker">Localização</span>
+      <h2 class="title">Venha nos <em>visitar</em></h2>
+      <ul class="info">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>Endereço</b><span>R. Rio Purus, 259<br>Nossa Senhora das Graças, Manaus – AM</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.9 7L4 20l1.5-4A8 8 0 1 1 20 11.5z"/></svg><div><b>WhatsApp</b><a href="https://wa.me/5592984090466" target="_blank" rel="noopener">(92) 98409-0466</a></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Horário</b><span>Confirme pelo WhatsApp</span></div></li>
+      </ul>
+      <div class="btns">
+        <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=R.+Rio+Purus,+259,+Nossa+Senhora+das+Gra%C3%A7as,+Manaus+AM" target="_blank" rel="noopener">Como chegar</a>
+        <a class="btn btn-dark" href="https://wa.me/5592984090466?text=Ol%C3%A1%2C%20Le%20Beautyque%20Beauty%20Studio" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+    <div class="map rv" style="--d:.15s"><iframe loading="lazy" title="Mapa do Le Beautyque Beauty Studio" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=R.+Rio+Purus,+259,+Nossa+Senhora+das+Gra%C3%A7as,+Manaus+AM&output=embed"></iframe></div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="final-bg" id="finalBg"></div>
+  <div class="wrap rv">
+    <h2>Seu momento de beleza <em>começa aqui</em></h2>
+    <p>Chame o Le Beautyque no WhatsApp, conte o que você precisa e combine o melhor dia para ser atendida.</p>
+    <a class="btn btn-gold" href="https://wa.me/5592984090466?text=Ol%C3%A1%2C%20Le%20Beautyque%20Beauty%20Studio" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a href="#topo" class="logo">Le <b>Beautyque</b></a>
+        <p style="max-width:26em;font-size:14.5px">Beauty studio e salão de beleza em Nossa Senhora das Graças, Manaus. Contato pelo WhatsApp.</p>
+        <div class="soc">
+          <a href="https://wa.me/5592984090466" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.5a9.45 9.45 0 0 1-4.82-1.32l-.35-.2-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.21 4.24-9.45 9.46-9.45 2.52 0 4.9.99 6.68 2.77a9.4 9.4 0 0 1 2.76 6.69c0 5.21-4.24 9.45-9.42 9.45z"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Navegação</h4><ul><li><a href="#sobre">Sobre</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#como">Como funciona</a></li><li><a href="#duvidas">Dúvidas</a></li><li><a href="#local">Localização</a></li></ul></div>
+      <div><h4>Contato</h4><ul><li>R. Rio Purus, 259<br>Nossa Senhora das Graças, Manaus – AM</li><li><a href="https://wa.me/5592984090466" target="_blank" rel="noopener">(92) 98409-0466</a></li></ul></div>
+    </div>
+    <div class="copy"><span>Prévia de site — proposta criada por Renan, divulgação digital em Manaus. Este não é o site oficial da empresa.</span><span>Imagens ilustrativas: Unsplash.</span></div>
+  </div>
+</footer>
+
+<div class="float">
+    <a class="fb wa" href="https://wa.me/5592984090466?text=Ol%C3%A1%2C%20Le%20Beautyque%20Beauty%20Studio" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp"><span class="tip">Fale conosco</span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.5a9.45 9.45 0 0 1-4.82-1.32l-.35-.2-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.21 4.24-9.45 9.46-9.45 2.52 0 4.9.99 6.68 2.77a9.4 9.4 0 0 1 2.76 6.69c0 5.21-4.24 9.45-9.42 9.45zM20.52 3.45A11.4 11.4 0 0 0 12.05 0C5.73 0 .59 5.14.59 11.46c0 2.02.53 3.99 1.53 5.73L.5 23.5l6.46-1.69a11.44 11.44 0 0 0 5.09 1.2h.01c6.32 0 11.46-5.14 11.46-11.46 0-3.06-1.19-5.94-3.36-8.1z"/></svg></a>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Galeria de imagens">
+  <button class="x" id="lbX" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <button class="pv" id="lbP" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <img id="lbImg" alt="">
+  <button class="nx" id="lbN" aria-label="Próxima"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+  <div class="count" id="lbC"></div>
+</div>
+
+<script>
+(function(){
+  var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  var nav=$('#nav'),prog=$('#progress'),heroBg=$('#heroBg'),finalBg=$('#finalBg');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var ticking=false;
+  function onScroll(){
+    var y=window.pageYOffset,h=document.documentElement.scrollHeight-window.innerHeight;
+    prog.style.width=(h>0?y/h*100:0)+'%';
+    nav.classList.toggle('scrolled',y>40);
+    if(!reduce){
+      if(y<window.innerHeight*1.2) heroBg.style.transform='translate3d(0,'+(y*.25)+'px,0)';
+      var f=finalBg.parentNode.getBoundingClientRect();
+      if(f.bottom>0&&f.top<window.innerHeight) finalBg.style.transform='translate3d(0,'+((f.top-window.innerHeight/2)*-.12)+'px,0)';
+    }
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  onScroll();
+  /* menu */
+  var burger=$('#burger');
+  function setMenu(o){nav.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Fechar menu':'Abrir menu');document.body.style.overflow=o?'hidden':''}
+  burger.addEventListener('click',function(){setMenu(!nav.classList.contains('open'))});
+  $$('#menu a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+  /* reveal */
+  var rv=$$('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    rv.forEach(function(el){io.observe(el)});
+  }else rv.forEach(function(el){el.classList.add('in')});
+  /* faq */
+  $$('.faq-q').forEach(function(b){b.addEventListener('click',function(){
+    var it=b.parentNode,open=it.classList.contains('open');
+    $$('.faq-item.open').forEach(function(o){o.classList.remove('open');$('.faq-q',o).setAttribute('aria-expanded','false')});
+    if(!open){it.classList.add('open');b.setAttribute('aria-expanded','true')}
+  })});
+  /* lightbox */
+  var imgs=$$('#mosaic img'),lb=$('#lb'),lbImg=$('#lbImg'),lbC=$('#lbC'),cur=0;
+  function show(i){cur=(i+imgs.length)%imgs.length;lbImg.src=imgs[cur].src;lbImg.alt=imgs[cur].alt;lbC.textContent=(cur+1)+' / '+imgs.length}
+  function openLb(i){show(i);lb.classList.add('on');document.body.style.overflow='hidden'}
+  function closeLb(){lb.classList.remove('on');document.body.style.overflow=''}
+  $$('#mosaic button').forEach(function(b){b.addEventListener('click',function(){openLb(+b.getAttribute('data-i'))})});
+  $('#lbX').addEventListener('click',closeLb);
+  $('#lbP').addEventListener('click',function(){show(cur-1)});
+  $('#lbN').addEventListener('click',function(){show(cur+1)});
+  lb.addEventListener('click',function(e){if(e.target===lb)closeLb()});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){closeLb();setMenu(false)}
+    if(lb.classList.contains('on')){if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)}
+  });
+  var sx=0;
+  lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',function(e){var d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(cur+(d<0?1:-1))});
+})();
+</script>
+</body>
+</html>
