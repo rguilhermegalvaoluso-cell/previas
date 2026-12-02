@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lanchonete do Pedrinho — Cachoeirinha, Manaus</title>
+<meta name="description" content="Lanchonete do Pedrinho, na Rua Professor Ernani Simão, 283, Cachoeirinha, Manaus. Chame no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf5ea;--ink:#2a1a12;--red:#b3261e;--red2:#8e1c16;--gold:#e0a526;--cream:#f3e7d1;--card:#fff;--r:18px;--sh:0 10px 30px rgba(42,26,18,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden;padding-top:38px}
+h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.15}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:90px 0}
+.tag{display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--red);font-weight:700;margin-bottom:12px}
+h2{font-size:clamp(1.9rem,4.5vw,3rem);margin-bottom:16px}
+.lead{max-width:620px;opacity:.8}
+.head-c{text-align:center}.head-c .lead{margin:0 auto}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:var(--gold);z-index:300}
+.preview{position:absolute;top:0;left:0;right:0;height:38px;background:#1d110b;color:#f3e7d1;font-size:.72rem;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 10px;z-index:120;line-height:1.2}
+header{position:fixed;top:38px;left:0;right:0;z-index:100;transition:.3s;padding:16px 0}
+header.sc{background:rgba(42,26,18,.92);backdrop-filter:blur(10px);padding:10px 0;top:0;box-shadow:0 4px 20px rgba(0,0,0,.2)}
+.nav{display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:'Playfair Display',serif;font-weight:800;font-size:1.3rem;color:#fff}
+.logo span{color:var(--gold)}
+nav ul{display:flex;gap:28px;list-style:none}
+nav a{color:#fff;font-weight:500;font-size:.95rem;position:relative}
+nav a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--gold);transition:.3s}
+nav a:hover::after{width:100%}
+.burger{display:none;background:none;border:0;width:40px;height:40px;cursor:pointer;position:relative;z-index:130}
+.burger i{position:absolute;left:8px;right:8px;height:2px;background:#fff;transition:.3s}
+.burger i:nth-child(1){top:12px}.burger i:nth-child(2){top:19px}.burger i:nth-child(3){top:26px}
+.burger.on i:nth-child(1){top:19px;transform:rotate(45deg)}.burger.on i:nth-child(2){opacity:0}.burger.on i:nth-child(3){top:19px;transform:rotate(-45deg)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:50px;font-weight:700;transition:.3s;border:2px solid transparent;cursor:pointer;font-size:1rem}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(0,0,0,.25)}
+.btn-r{background:var(--red);color:#fff}.btn-r:hover{background:var(--red2)}
+.btn-o{border-color:#fff;color:#fff}.btn-o:hover{background:#fff;color:var(--ink)}
+.btn-g{background:var(--gold);color:var(--ink)}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;color:#fff;overflow:hidden;margin-top:-38px}
+.hero-bg{position:absolute;inset:-10% 0;background:url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1800&q=80') center/cover;will-change:transform}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(29,17,11,.88) 20%,rgba(29,17,11,.45));z-index:1}
+.hero .wrap{position:relative;z-index:2;padding-top:110px;padding-bottom:90px}
+.hero h1{font-size:clamp(2.4rem,7vw,5rem);max-width:760px;margin-bottom:20px}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero p{max-width:540px;font-size:1.1rem;opacity:.92;margin-bottom:34px}
+.hero .btns{display:flex;gap:14px;flex-wrap:wrap}
+.hero .tag{color:var(--gold)}
+.scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;width:26px;height:42px;border:2px solid #fff;border-radius:20px}
+.scroll::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;background:#fff;border-radius:2px;animation:sc 1.6s infinite}
+@keyframes sc{0%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(14px)}}
+.hero .in{opacity:0;transform:translateY(30px);animation:up .9s forwards}
+.hero .in:nth-child(2){animation-delay:.15s}.hero .in:nth-child(3){animation-delay:.3s}.hero .in:nth-child(4){animation-delay:.45s}
+@keyframes up{to{opacity:1;transform:none}}
+.strip{margin-top:-60px;position:relative;z-index:5;padding:0}
+.strip .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.fc{background:var(--card);border-radius:var(--r);padding:26px;box-shadow:var(--sh);display:flex;gap:16px;align-items:flex-start;transition:.3s}
+.fc:hover{transform:translateY(-6px)}
+.fc svg{flex:none;width:40px;height:40px;stroke:var(--red);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fc h3{font-size:1.05rem;font-family:'DM Sans';font-weight:700;margin-bottom:2px}
+.fc p{font-size:.92rem;opacity:.75}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.about-img{position:relative}
+.about-img img{border-radius:var(--r);aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:var(--sh)}
+.about-img::before{content:"";position:absolute;inset:22px -22px -22px 22px;border:3px solid var(--gold);border-radius:var(--r);z-index:-1}
+.about p{margin-top:14px;opacity:.85}
+.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:34px 0}
+.tab{padding:10px 24px;border-radius:40px;border:2px solid var(--ink);background:none;font:inherit;font-weight:700;cursor:pointer;transition:.3s}
+.tab.on,.tab:hover{background:var(--ink);color:#fff}
+.cards{display:none;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.cards.on{display:grid;animation:up .5s}
+.card{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);transition:.3s}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(179,38,30,.2)}
+.card .im{overflow:hidden;aspect-ratio:4/3}
+.card img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.card:hover img{transform:scale(1.1)}
+.card div.t{padding:22px}
+.card h3{font-size:1.3rem;margin-bottom:6px}
+.card p{font-size:.93rem;opacity:.75}
+.note{text-align:center;margin-top:28px;font-size:.92rem;opacity:.7}
+.gal-bg{background:var(--cream)}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:14px;margin-top:40px}
+.mosaic button{border:0;padding:0;border-radius:14px;overflow:hidden;cursor:pointer;background:none}
+.mosaic button:nth-child(1){grid-column:span 2;grid-row:span 2}
+.mosaic button:nth-child(4){grid-row:span 2}
+.mosaic button:nth-child(5){grid-column:span 2}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.mosaic button:hover img{transform:scale(1.12);filter:brightness(.85)}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:400;display:none;align-items:center;justify-content:center}
+.lb.on{display:flex}
+.lb img{max-height:86vh;max-width:90vw;border-radius:10px}
+.lb button{position:absolute;background:rgba(255,255,255,.15);border:0;color:#fff;width:48px;height:48px;border-radius:50%;font-size:1.6rem;cursor:pointer;transition:.3s}
+.lb button:hover{background:var(--red)}
+.lb .x{top:20px;right:20px}.lb .p{left:16px}.lb .n{right:16px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px;margin-top:46px;counter-reset:s}
+.step{background:var(--card);border-radius:var(--r);padding:34px 26px;box-shadow:var(--sh);position:relative;counter-increment:s}
+.step::before{content:counter(s);position:absolute;top:-22px;left:24px;width:46px;height:46px;border-radius:50%;background:var(--red);color:#fff;font:700 1.3rem 'Playfair Display';display:flex;align-items:center;justify-content:center}
+.step h3{font-size:1.2rem;margin-bottom:6px}.step p{opacity:.75;font-size:.95rem}
+.faq{max-width:780px;margin:40px auto 0}
+.q{background:var(--card);border-radius:14px;margin-bottom:14px;box-shadow:0 4px 14px rgba(42,26,18,.08);overflow:hidden}
+.q button{width:100%;text-align:left;background:none;border:0;padding:20px 24px;font:700 1.05rem 'DM Sans';cursor:pointer;display:flex;justify-content:space-between;gap:16px;color:var(--ink)}
+.q button::after{content:"+";font-size:1.6rem;color:var(--red);transition:.3s;line-height:1}
+.q.on button::after{transform:rotate(45deg)}
+.q .a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.q .a p{padding:0 24px 22px;opacity:.8}
+.loc{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:stretch;margin-top:40px}
+.loc .info{background:var(--card);border-radius:var(--r);padding:34px;box-shadow:var(--sh)}
+.loc .info p{margin:10px 0 22px}
+.loc .info .btn{margin:0 10px 10px 0}
+.loc iframe{width:100%;min-height:380px;height:100%;border:0;border-radius:var(--r);box-shadow:var(--sh)}
+.cta{background:linear-gradient(120deg,var(--red2),var(--red));color:#fff;text-align:center;padding:90px 0}
+.cta h2{max-width:700px;margin:0 auto 16px}.cta p{max-width:520px;margin:0 auto 32px;opacity:.9}
+footer{background:#1d110b;color:#e9dcc6;padding:60px 0 100px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}
+footer h4{color:var(--gold);margin-bottom:12px;font-family:'DM Sans'}
+footer li{list-style:none;margin-bottom:6px}footer a:hover{color:var(--gold)}
+.fine{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:.82rem;opacity:.7;text-align:center}
+.fab{position:fixed;right:18px;bottom:18px;z-index:200;display:flex;flex-direction:column;gap:12px;align-items:center}
+.fab a{position:relative;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.3);transition:.3s}
+.fab a:hover{transform:scale(1.1)}
+.fab svg{width:32px;height:32px;fill:#fff}
+.wa{background:#25D366;animation:pulse 2.2s infinite}
+.ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+.fab a span{position:absolute;right:72px;background:#1d110b;color:#fff;padding:6px 12px;border-radius:8px;font-size:.85rem;white-space:nowrap;opacity:0;pointer-events:none;transition:.3s}
+.fab a:hover span{opacity:1}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s}
+.rv.v{opacity:1;transform:none}
+@media(max-width:860px){
+ section{padding:64px 0}
+ .burger{display:block}
+ nav{position:fixed;inset:0;background:rgba(29,17,11,.97);display:flex;align-items:center;justify-content:center;transform:translateX(100%);transition:.4s;z-index:120}
+ nav.on{transform:none}
+ nav ul{flex-direction:column;text-align:center;gap:26px}nav a{font-size:1.5rem}
+ .about,.loc,.fg{grid-template-columns:1fr}
+ .about{gap:50px}
+ .mosaic{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+ .mosaic button:nth-child(1){grid-column:span 2;grid-row:span 2}.mosaic button:nth-child(4){grid-row:auto}.mosaic button:nth-child(5){grid-column:span 2}
+ .fab a{width:54px;height:54px}.fab{right:12px;bottom:12px}
+ .fab a span{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.hero .in{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<div class="preview">Prévia de site — proposta criada por Renan, divulgação digital em Manaus. Este não é o site oficial da empresa.</div>
+<header id="hd"><div class="wrap nav">
+<a href="#topo" class="logo">Lanchonete do <span>Pedrinho</span></a>
+<button class="burger" id="bg" aria-label="Abrir menu"><i></i><i></i><i></i></button>
+<nav id="nv"><ul>
+<li><a href="#sobre">Sobre</a></li><li><a href="#cardapio">Cardápio</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#pedido">Como pedir</a></li><li><a href="#duvidas">Dúvidas</a></li><li><a href="#contato">Contato</a></li>
+</ul></nav></div></header>
+
+<section class="hero" id="topo" style="padding:0">
+<div class="hero-bg" id="hbg"></div>
+<div class="wrap">
+<span class="tag in">Cachoeirinha · Manaus</span>
+<h1 class="in">Lanche feito na hora, <em>pertinho de você</em>.</h1>
+<p class="in">Na Rua Professor Ernani Simão, a Lanchonete do Pedrinho espera você. Chame no WhatsApp e combine seu pedido.</p>
+<div class="btns in">
+<a class="btn btn-r" href="https://wa.me/5592991716141?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Lanchonete%20do%20Pedrinho!" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+<a class="btn btn-o" href="#cardapio">Ver o cardápio</a></div></div>
+<div class="scroll"></div>
+</section>
+
+<section class="strip"><div class="wrap grid">
+<div class="fc rv"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><h3>Cachoeirinha</h3><p>Rua Prof. Ernani Simão, 283</p></div></div>
+<div class="fc rv"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 01-13.4 7.8L3 21l1.3-4.4A9 9 0 1121 12z"/><path d="M9 9c0 3 3 6 6 6l1-2-2-1-1 .8c-.8-.4-1.4-1-1.8-1.8L12 10l-1-2z"/></svg><div><h3>WhatsApp</h3><p>(92) 99171-6141</p></div></div>
+<div class="fc rv"><svg viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 01-16 0z"/><path d="M5 8c1-3 4-4 7-4s6 1 7 4z"/><path d="M3 14h18"/></svg><div><h3>Lanches e salgados</h3><p>Opções para o dia a dia</p></div></div>
+<div class="fc rv"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><h3>Horário</h3><p>Consulte no WhatsApp</p></div></div>
+</div></section>
+
+<section id="sobre"><div class="wrap about">
+<div class="rv"><span class="tag">Sobre</span><h2>Uma lanchonete de bairro, do jeito que o bairro gosta.</h2>
+<p>A Lanchonete do Pedrinho atende a Cachoeirinha, em Manaus, com lanches e salgados para a pausa do dia, o lanche da tarde ou aquela fome fora de hora.</p>
+<p>O contato é direto: você chama no WhatsApp, tira suas dúvidas e combina o pedido sem complicação.</p>
+<p style="margin-top:26px"><a class="btn btn-r" href="#contato">Como chegar</a></p></div>
+<div class="about-img rv"><img loading="lazy" src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=1000&q=80" alt="Sanduíche com batata frita"></div>
+</div></section>
+
+<section id="cardapio" style="background:var(--cream)"><div class="wrap">
+<div class="head-c rv"><span class="tag">Cardápio</span><h2>O que você encontra por aqui</h2><p class="lead">Categorias de referência do tipo de negócio. Os itens e as opções do dia são confirmados direto com a lanchonete.</p></div>
+<div class="tabs rv"><button class="tab on" data-t="a">Lanches</button><button class="tab" data-t="b">Salgados</button><button class="tab" data-t="c">Bebidas</button></div>
+<div class="cards on" id="a">
+<div class="card"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=800&q=80" alt="Hambúrguer"></div><div class="t"><h3>Hambúrgueres</h3><p>Lanches no pão, para matar a fome de verdade.</p></div></div>
+<div class="card"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1553909489-cd47e0907980?w=800&q=80" alt="Sanduíche"></div><div class="t"><h3>Sanduíches</h3><p>Opções para o almoço rápido ou o lanche da tarde.</p></div></div>
+<div class="card"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=800&q=80" alt="Batata frita"></div><div class="t"><h3>Acompanhamentos</h3><p>Para completar o pedido.</p></div></div></div>
+<div class="cards" id="b"><div class="card"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=800&q=80" alt="Salgado"></div><div class="t"><h3>Salgados</h3><p>Para o café, o intervalo ou o lanche. Pergunte pelas opções do dia.</p></div></div></div>
+<div class="cards" id="c"><div class="card"><div class="im"><img loading="lazy" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&q=80" alt="Lanche"></div><div class="t"><h3>Bebidas</h3><p>Consulte no WhatsApp o que está disponível.</p></div></div></div>
+<p class="note">Valores e itens: consulte direto com a lanchonete.</p>
+</div></section>
+
+<section id="galeria" class="gal-bg" style="background:var(--bg)"><div class="wrap">
+<div class="head-c rv"><span class="tag">Galeria</span><h2>Dá água na boca</h2><p class="lead">Imagens ilustrativas do tipo de lanche.</p></div>
+<div class="mosaic rv" id="mo">
+<button><img loading="lazy" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1200&q=80" alt="Hambúrguer"></button>
+<button><img loading="lazy" src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=800&q=80" alt="Lanche"></button>
+<button><img loading="lazy" src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=800&q=80" alt="Hambúrguer"></button>
+<button><img loading="lazy" src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=800&q=80" alt="Batata"></button>
+<button><img loading="lazy" src="https://images.unsplash.com/photo-1553909489-cd47e0907980?w=1000&q=80" alt="Sanduíche"></button>
+<button><img loading="lazy" src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=800&q=80" alt="Salgado"></button>
+</div></div></section>
+<div class="lb" id="lb"><button class="x" aria-label="Fechar">&times;</button><button class="p" aria-label="Anterior">&#8249;</button><img id="lbi" alt=""><button class="n" aria-label="Próxima">&#8250;</button></div>
+
+<section id="pedido" style="background:var(--cream)"><div class="wrap">
+<div class="head-c rv"><span class="tag">Como pedir</span><h2>Simples do começo ao fim</h2></div>
+<div class="steps">
+<div class="step rv"><h3>Chame no WhatsApp</h3><p>Toque no botão e mande uma mensagem para (92) 99171-6141.</p></div>
+<div class="step rv"><h3>Escolha seu lanche</h3><p>Pergunte as opções do dia e tire suas dúvidas.</p></div>
+<div class="step rv"><h3>Combine a retirada</h3><p>Confirme com a lanchonete como receber ou retirar seu pedido.</p></div>
+</div></div></section>
+
+<section id="duvidas"><div class="wrap">
+<div class="head-c rv"><span class="tag">Dúvidas</span><h2>Perguntas frequentes</h2></div>
+<div class="faq rv">
+<div class="q"><button>Onde fica a lanchonete?</button><div class="a"><p>Rua Professor Ernani Simão, 283, bairro Cachoeirinha, Manaus (AM).</p></div></div>
+<div class="q"><button>Como faço um pedido?</button><div class="a"><p>Chame no WhatsApp (92) 99171-6141 e combine seu pedido diretamente.</p></div></div>
+<div class="q"><button>Qual o horário de funcionamento?</button><div class="a"><p>Confirme o horário atualizado pelo WhatsApp antes de ir.</p></div></div>
+<div class="q"><button>Quais lanches vocês têm?</button><div class="a"><p>As opções e valores são informados pela lanchonete. Pergunte no WhatsApp.</p></div></div>
+</div></div></section>
+
+<section id="contato" style="background:var(--cream)"><div class="wrap">
+<div class="head-c rv"><span class="tag">Contato</span><h2>Venha nos visitar</h2></div>
+<div class="loc">
+<div class="info rv"><h3>Lanchonete do Pedrinho</h3><p>Rua Professor Ernani Simão, 283<br>Cachoeirinha, Manaus · AM<br>WhatsApp: (92) 99171-6141<br>Horário: consulte pelo WhatsApp</p>
+<a class="btn btn-r" href="https://wa.me/5592991716141" target="_blank" rel="noopener">WhatsApp</a>
+<a class="btn btn-g" href="https://www.google.com/maps/search/?api=1&query=Rua+Professor+Ernani+Sim%C3%A3o+283+Cachoeirinha+Manaus" target="_blank" rel="noopener">Como chegar</a></div>
+<iframe class="rv" loading="lazy" title="Mapa" src="https://www.google.com/maps?q=Rua+Professor+Ernani+Sim%C3%A3o+283+Cachoeirinha+Manaus&output=embed"></iframe>
+</div></div></section>
+
+<section class="cta"><div class="wrap rv"><h2>Bateu a fome? Chame o Pedrinho.</h2><p>Mande uma mensagem e combine seu lanche.</p>
+<a class="btn btn-g" href="https://wa.me/5592991716141?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Lanchonete%20do%20Pedrinho!" target="_blank" rel="noopener">Pedir pelo WhatsApp</a></div></section>
+
+<footer><div class="wrap"><div class="fg">
+<div><div class="logo">Lanchonete do <span>Pedrinho</span></div><p style="margin-top:10px">Rua Professor Ernani Simão, 283<br>Cachoeirinha, Manaus · AM</p></div>
+<div><h4>Links</h4><ul><li><a href="#sobre">Sobre</a></li><li><a href="#cardapio">Cardápio</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#contato">Contato</a></li></ul></div>
+<div><h4>Contato</h4><ul><li><a href="https://wa.me/5592991716141" target="_blank" rel="noopener">(92) 99171-6141</a></li></ul></div>
+</div><div class="fine">Prévia de site — proposta criada por Renan, divulgação digital em Manaus. Este não é o site oficial da empresa.</div></div></footer>
+
+<div class="fab"><a class="wa" href="https://wa.me/5592991716141?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Lanchonete%20do%20Pedrinho!" target="_blank" rel="noopener" aria-label="WhatsApp"><span>Fale conosco</span>
+<svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2z"/></svg></a></div>
+
+<script>
+(function(){
+var hd=document.getElementById('hd'),pg=document.getElementById('prog'),hb=document.getElementById('hbg');
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function sc(){var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;pg.style.width=(h>0?y/h*100:0)+'%';hd.classList.toggle('sc',y>40);if(!rm&&y<innerHeight)hb.style.transform='translateY('+y*.3+'px)'}
+addEventListener('scroll',sc,{passive:true});sc();
+var bg=document.getElementById('bg'),nv=document.getElementById('nv');
+function tg(f){bg.classList.toggle('on',f);nv.classList.toggle('on',f)}
+bg.onclick=function(){tg(!nv.classList.contains('on'))};
+nv.querySelectorAll('a').forEach(function(a){a.onclick=function(){tg(false)}});
+var els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var sib=[].indexOf.call(e.target.parentNode.children,e.target);e.target.style.transitionDelay=Math.min(sib,5)*.08+'s';e.target.classList.add('v');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})}else els.forEach(function(e){e.classList.add('v')});
+document.querySelectorAll('.tab').forEach(function(t){t.onclick=function(){document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on')});document.querySelectorAll('.cards').forEach(function(x){x.classList.remove('on')});t.classList.add('on');document.getElementById(t.dataset.t).classList.add('on')}});
+document.querySelectorAll('.q').forEach(function(q){q.querySelector('button').onclick=function(){var a=q.querySelector('.a'),o=q.classList.toggle('on');a.style.maxHeight=o?a.scrollHeight+'px':0}});
+var imgs=[].map.call(document.querySelectorAll('#mo img'),function(i){return i.src.replace('w=800','w=1600').replace('w=1000','w=1600').replace('w=1200','w=1600')});var cur=0,lb=document.getElementById('lb'),li=document.getElementById('lbi');
+function show(i){cur=(i+imgs.length)%imgs.length;li.src=imgs[cur]}
+document.querySelectorAll('#mo button').forEach(function(b,i){b.onclick=function(){show(i);lb.classList.add('on')}});
+lb.querySelector('.x').onclick=function(){lb.classList.remove('on')};
+lb.querySelector('.p').onclick=function(){show(cur-1)};lb.querySelector('.n').onclick=function(){show(cur+1)};
+lb.onclick=function(e){if(e.target===lb)lb.classList.remove('on')};
+addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+})();
+</script>
+</body>
+</html>
