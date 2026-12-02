@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AM Nail Art Studio | Unhas em Aleixo, Manaus</title>
+<meta name="description" content="Prévia de site para o AM Nail Art Studio, estúdio de unhas no Aleixo, Manaus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2a1218;--wine:#6b1d33;--rose:#c9788a;--nude:#f6e9e4;--cream:#fcf6f2;--gold:#b98a4a;--text:#4a3a3d;--r:20px;--sh:0 14px 40px rgba(42,18,24,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'DM Sans',sans-serif;color:var(--text);background:var(--cream);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;color:var(--ink);line-height:1.1;font-weight:600}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:96px 0}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:14px;display:block}
+h2{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:18px}
+.lead{max-width:620px;margin-bottom:44px}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--rose));z-index:200}
+.banner{background:var(--ink);color:#e9d9d3;font-size:.72rem;text-align:center;padding:8px 14px;position:relative;z-index:120}
+header{position:fixed;top:0;left:0;right:0;z-index:100;transition:.3s;padding:18px 0;margin-top:0}
+header.top{top:auto}
+header.solid{background:rgba(252,246,242,.92);backdrop-filter:blur(14px);box-shadow:0 2px 24px rgba(42,18,24,.08);padding:12px 0}
+.nav{display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:'Cormorant Garamond',serif;font-size:1.55rem;font-weight:700;color:#fff;letter-spacing:.04em;transition:.3s}
+.logo i{color:var(--gold);font-style:normal}
+header.solid .logo{color:var(--ink)}
+nav ul{display:flex;gap:30px;list-style:none;align-items:center}
+nav a{font-size:.92rem;color:#fff;transition:.3s;position:relative}
+header.solid nav a{color:var(--ink)}
+nav a:not(.btn)::after{content:'';position:absolute;left:0;bottom:-4px;height:1px;width:0;background:var(--gold);transition:.3s}
+nav a:not(.btn):hover::after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:50px;font-weight:700;font-size:.95rem;transition:.3s;border:1.5px solid transparent;cursor:pointer}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.2)}
+.btn-gold{background:var(--gold);color:#fff}
+.btn-gold:hover{background:#a67a3c}
+.btn-line{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-line:hover{background:#fff;color:var(--ink)}
+.btn-dark{background:var(--wine);color:#fff}
+.btn svg{width:20px;height:20px;fill:currentColor}
+nav .btn{padding:10px 20px;background:var(--gold);color:#fff!important}
+.burger{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer;position:relative;z-index:130}
+.burger span{position:absolute;left:10px;right:10px;height:2px;background:#fff;transition:.3s}
+header.solid .burger span,.burger.open span{background:var(--ink)}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
+.burger.open span:nth-child(1){top:21px;transform:rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){top:21px;transform:rotate(-45deg)}
+.hero{min-height:100vh;position:relative;display:flex;align-items:center;color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:-8% 0;background:url('https://images.unsplash.com/photo-1604654894610-df63bc536371?w=1800&q=80') center/cover;will-change:transform}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(100deg,rgba(42,18,24,.88) 15%,rgba(42,18,24,.45) 70%);z-index:1}
+.hero .wrap{position:relative;z-index:2;padding-top:110px;padding-bottom:90px}
+.hero h1{color:#fff;font-size:clamp(2.9rem,8vw,6rem);max-width:780px;margin-bottom:22px}
+.hero h1 em{color:#e7c694;font-weight:500}
+.hero p{max-width:520px;font-size:1.1rem;color:#f0e2dc;margin-bottom:34px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;width:26px;height:42px;border:2px solid rgba(255,255,255,.7);border-radius:20px}
+.scroll::after{content:'';position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:sc 1.6s infinite}
+@keyframes sc{0%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(16px)}}
+.hero .wrap>*{animation:up .9s both}
+.hero .wrap>*:nth-child(2){animation-delay:.15s}.hero .wrap>*:nth-child(3){animation-delay:.3s}.hero .wrap>*:nth-child(4){animation-delay:.45s}
+@keyframes up{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+.facts{margin-top:-60px;position:relative;z-index:5;padding:0}
+.facts .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.fact{background:#fff;border-radius:var(--r);padding:26px;box-shadow:var(--sh);display:flex;gap:16px;align-items:flex-start;transition:.3s}
+.fact:hover{transform:translateY(-6px)}
+.fact svg{width:34px;height:34px;flex:none;stroke:var(--wine);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.fact b{display:block;color:var(--ink);font-size:1rem}
+.fact span{font-size:.9rem}
+.about .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.frame{position:relative}
+.frame img{border-radius:var(--r);width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:var(--sh)}
+.frame::before{content:'';position:absolute;inset:-18px 18px 18px -18px;border:1.5px solid var(--gold);border-radius:var(--r);z-index:-1}
+.frame .small{position:absolute;right:-22px;bottom:-26px;width:44%;aspect-ratio:1;border:6px solid var(--cream);border-radius:var(--r);object-fit:cover;box-shadow:var(--sh)}
+.about p{margin-bottom:16px}
+.tabs{display:flex;gap:10px;margin-bottom:34px;flex-wrap:wrap}
+.tab{padding:11px 24px;border-radius:50px;border:1.5px solid var(--wine);background:transparent;color:var(--wine);font:700 .9rem 'DM Sans';cursor:pointer;transition:.3s}
+.tab.on,.tab:hover{background:var(--wine);color:#fff}
+.panel{display:none;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.panel.on{display:grid;animation:up .5s both}
+.card{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 6px 22px rgba(42,18,24,.08);transition:.3s;position:relative}
+.card:hover{transform:translateY(-8px);box-shadow:var(--sh)}
+.card .im{overflow:hidden;aspect-ratio:4/3}
+.card img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.card:hover img{transform:scale(1.1)}
+.card div.t{padding:22px}
+.card h3{font-size:1.6rem;margin-bottom:6px}
+.card p{font-size:.93rem}
+.note{margin-top:28px;font-size:.9rem;opacity:.85}
+.dark{background:var(--ink);color:#e9d9d3}
+.dark h2,.dark h3{color:#fff}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:14px}
+.gal button{border:0;padding:0;border-radius:16px;overflow:hidden;cursor:zoom-in;position:relative;background:#000}
+.gal button:nth-child(1){grid-column:span 2;grid-row:span 2}
+.gal button:nth-child(4){grid-row:span 2}
+.gal button:nth-child(5){grid-column:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.gal button:hover img{transform:scale(1.1);filter:brightness(.8)}
+.lb{position:fixed;inset:0;background:rgba(20,8,12,.95);z-index:300;display:none;align-items:center;justify-content:center;padding:20px}
+.lb.on{display:flex;animation:fade .3s}
+@keyframes fade{from{opacity:0}}
+.lb img{max-height:86vh;max-width:92vw;border-radius:12px}
+.lb button{position:absolute;background:rgba(255,255,255,.14);border:0;color:#fff;width:50px;height:50px;border-radius:50%;font-size:1.6rem;cursor:pointer;transition:.3s}
+.lb button:hover{background:var(--gold)}
+.lb .x{top:18px;right:18px}.lb .p{left:14px;top:50%}.lb .n{right:14px;top:50%}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px;counter-reset:s}
+.step{position:relative;padding-top:70px}
+.step::before{counter-increment:s;content:'0' counter(s);position:absolute;top:0;left:0;font:600 3.6rem 'Cormorant Garamond';color:var(--gold);line-height:1}
+.step::after{content:'';position:absolute;top:30px;left:70px;right:-20px;height:1px;background:rgba(185,138,74,.4)}
+.step:last-child::after{display:none}
+.step h3{font-size:1.5rem;margin-bottom:8px}
+.faq{max-width:780px}
+.q{border-bottom:1px solid rgba(107,29,51,.2)}
+.q button{width:100%;background:none;border:0;text-align:left;padding:22px 0;font:600 1.5rem 'Cormorant Garamond';color:var(--ink);display:flex;justify-content:space-between;gap:16px;cursor:pointer}
+.q button::after{content:'+';font-size:1.8rem;color:var(--gold);transition:.3s;line-height:1}
+.q.on button::after{transform:rotate(45deg)}
+.q .a{max-height:0;overflow:hidden;transition:max-height .4s}
+.q .a p{padding:0 0 22px}
+.contact .grid{display:grid;grid-template-columns:1fr 1.3fr;gap:44px}
+.contact ul{list-style:none;margin:22px 0 28px}
+.contact li{padding:12px 0;border-bottom:1px solid rgba(107,29,51,.15)}
+.contact li b{color:var(--ink);display:block}
+iframe{width:100%;height:100%;min-height:380px;border:0;border-radius:var(--r);box-shadow:var(--sh)}
+.final{background:linear-gradient(135deg,var(--wine),var(--ink));color:#fff;text-align:center;padding:90px 0}
+.final h2{color:#fff;max-width:700px;margin:0 auto 16px}
+.final p{max-width:520px;margin:0 auto 30px;color:#ead9d3}
+footer{background:#1d0b10;color:#cdb9b3;padding:60px 0 24px;font-size:.92rem}
+footer .grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:34px;margin-bottom:34px}
+footer h4{color:#fff;font-family:'Cormorant Garamond';font-size:1.3rem;margin-bottom:10px}
+footer a:hover{color:var(--gold)}
+footer li{list-style:none;margin-bottom:6px}
+.preview{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;text-align:center;font-size:.8rem;color:#e7c694}
+.float{position:fixed;right:18px;bottom:18px;z-index:150;display:flex;flex-direction:column;gap:12px}
+.wa{width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.3);position:relative;transition:.3s;animation:pulse 2.4s infinite}
+.wa:hover{transform:scale(1.12)}
+.wa svg{width:34px;height:34px;fill:#fff}
+.wa::before{content:'Fale conosco';position:absolute;right:72px;background:var(--ink);color:#fff;font-size:.82rem;padding:7px 13px;border-radius:8px;white-space:nowrap;opacity:0;transform:translateX(8px);transition:.3s;pointer-events:none}
+.wa:hover::before{opacity:1;transform:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55),0 8px 22px rgba(0,0,0,.3)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0),0 8px 22px rgba(0,0,0,.3)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 8px 22px rgba(0,0,0,.3)}}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:860px){
+section{padding:70px 0}
+.burger{display:block}
+nav ul{position:fixed;inset:0 0 0 30%;background:var(--cream);flex-direction:column;justify-content:center;gap:26px;transform:translateX(100%);transition:.4s;box-shadow:-10px 0 40px rgba(0,0,0,.2)}
+nav ul.open{transform:none}
+nav ul a{color:var(--ink)!important;font-size:1.2rem}
+.about .grid,.contact .grid{grid-template-columns:1fr;gap:50px}
+.gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+.gal button:nth-child(n){grid-column:auto;grid-row:auto}
+.gal button:nth-child(1){grid-column:span 2;grid-row:span 2}
+.step::after{display:none}
+footer .grid{grid-template-columns:1fr}
+.frame .small{right:-8px}
+.wa::before{display:none}
+.float{right:14px;bottom:14px}
+.wa{width:56px;height:56px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<div class="banner">Prévia de site — proposta criada por Renan, divulgação digital em Manaus. Este não é o site oficial da empresa.</div>
+<header id="hd" class="top">
+<div class="wrap nav">
+<a href="#topo" class="logo">AM Nail Art <i>Studio</i></a>
+<button class="burger" id="bg" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+<nav><ul id="menu">
+<li><a href="#sobre">Sobre</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#faq">Dúvidas</a></li><li><a href="#contato">Contato</a></li>
+<li><a class="btn" href="https://wa.me/5592999758225" target="_blank" rel="noopener">Agendar</a></li>
+</ul></nav>
+</div>
+</header>
+
+<section class="hero" id="topo" style="padding:0">
+<div class="hero-bg" id="hbg"></div>
+<div class="wrap">
+<span class="eyebrow" style="color:#e7c694">Estúdio de unhas · Aleixo, Manaus</span>
+<h1>Unhas com <em>design</em>, cuidado e atenção a cada detalhe</h1>
+<p>Esmaltação, alongamento e nail art em um ambiente pensado para você relaxar. Agende seu horário direto pelo WhatsApp.</p>
+<div class="cta">
+<a class="btn btn-gold" href="https://wa.me/5592999758225?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.4L3 29l6.8-1.8A13 13 0 1 0 16 3zm0 23.7c-2 0-3.9-.5-5.6-1.5l-.4-.2-4 1 1.1-3.9-.3-.4A10.700 10.700 0 1 1 16 26.700zm5.900-8c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.200-.2.300-.8 1-1 1.200-.2.200-.4.200-.700.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.300-.2-.3 0-.5.100-.7l.5-.6c.2-.2.200-.3.300-.5.100-.2.100-.4 0-.6-.1-.2-.7-1.800-1-2.400-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.200-1.200 2.900s1.200 3.400 1.400 3.600c.2.200 2.400 3.700 5.800 5.200.8.400 1.500.6 2 .8.800.3 1.600.2 2.200.1.700-.1 1.900-.8 2.200-1.500.3-.8.300-1.400.2-1.500-.1-.2-.3-.3-.6-.4z"/></svg>Agendar pelo WhatsApp</a>
+<a class="btn btn-line" href="#servicos">Ver serviços</a>
+</div>
+</div>
+<div class="scroll"></div>
+</section>
+
+<section class="facts"><div class="wrap grid">
+<div class="fact rv"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.100 7-11.500A7 7 0 0 0 5 9.500C5 14.900 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg><div><b>Aleixo, Manaus</b><span>Rua Gabriel Gonçalves, 83</span></div></div>
+<div class="fact rv"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Seg a sáb, 9h às 20h</b><span>Domingo fechado</span></div></div>
+<div class="fact rv"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><div><b>Agende pelo WhatsApp</b><span>(92) 99975-8225</span></div></div>
+<div class="fact rv"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h3"/></svg><div><b>Várias formas de pagamento</b><span>Cartão, Pix e dinheiro</span></div></div>
+</div></section>
+
+<section class="about" id="sobre"><div class="wrap grid">
+<div class="frame rv"><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?w=1000&q=80" alt="Manicure em atendimento" loading="lazy"><img class="small" src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?w=600&q=80" alt="Unhas esmaltadas em tom nude" loading="lazy"></div>
+<div class="rv">
+<span class="eyebrow">Sobre o estúdio</span>
+<h2>Um espaço para cuidar das suas unhas com calma</h2>
+<p>O AM Nail Art Studio fica no bairro Aleixo, em Manaus, e atende de segunda a sábado com horário marcado. O foco é o cuidado com as unhas, do básico ao mais artístico.</p>
+<p>Atendemos adultos e crianças, e o estúdio conta com Wi-Fi para você aproveitar o tempo enquanto cuida de si.</p>
+<p>Para saber quais serviços e modelos estão disponíveis, é só chamar no WhatsApp e combinar o melhor horário.</p>
+<a class="btn btn-dark" href="https://wa.me/5592999758225" target="_blank" rel="noopener">Conversar agora</a>
+</div></div></section>
+
+<section id="servicos" style="background:var(--nude)"><div class="wrap">
+<span class="eyebrow rv">Serviços</span>
+<h2 class="rv">O que você encontra no estúdio</h2>
+<p class="lead rv">Tipos de atendimento comuns em estúdios de unhas. Consulte no WhatsApp a disponibilidade e os modelos do estúdio.</p>
+<div class="tabs rv"><button class="tab on" data-t="0">Cuidado e esmalte</button><button class="tab" data-t="1">Alongamento</button><button class="tab" data-t="2">Nail art</button></div>
+<div class="panel on" data-p="0">
+<div class="card"><div class="im"><img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=800&q=80" alt="Mãos cuidadas" loading="lazy"></div><div class="t"><h3>Manicure</h3><p>Cuidado das mãos e unhas, com acabamento limpo e natural.</p></div></div>
+<div class="card"><div class="im"><img src="https://images.unsplash.com/photo-1599948128020-9a44505b0d1b?w=800&q=80" alt="Esmaltes coloridos" loading="lazy"></div><div class="t"><h3>Esmaltação</h3><p>Escolha entre cores clássicas e tendências do momento.</p></div></div>
+<div class="card"><div class="im"><img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?w=800&q=80" alt="Unhas nude" loading="lazy"></div><div class="t"><h3>Acabamento nude</h3><p>Visual discreto e elegante para o dia a dia.</p></div></div>
+</div>
+<div class="panel" data-p="1">
+<div class="card"><div class="im"><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?w=800&q=80" alt="Aplicação de alongamento" loading="lazy"></div><div class="t"><h3>Alongamento</h3><p>Unhas mais longas e resistentes, no formato que combina com você.</p></div></div>
+<div class="card"><div class="im"><img src="https://images.unsplash.com/photo-1604902396830-aca29e19b067?w=800&q=80" alt="Unhas em rosa" loading="lazy"></div><div class="t"><h3>Manutenção</h3><p>Mantenha o resultado bonito entre uma visita e outra.</p></div></div>
+</div>
+<div class="panel" data-p="2">
+<div class="card"><div class="im"><img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=800&q=80" alt="Nail art vermelha" loading="lazy"></div><div class="t"><h3>Nail art</h3><p>Desenhos e detalhes exclusivos para deixar suas unhas com personalidade.</p></div></div>
+<div class="card"><div class="im"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800&q=80" alt="Unhas decoradas" loading="lazy"></div><div class="t"><h3>Decoração</h3><p>Efeitos, texturas e combinações para ocasiões especiais.</p></div></div>
+</div>
+<p class="note">Valores e modelos: consulte pelo WhatsApp.</p>
+</div></section>
+
+<section class="dark" id="galeria"><div class="wrap">
+<span class="eyebrow rv">Galeria</span>
+<h2 class="rv">Inspirações para suas unhas</h2>
+<p class="lead rv">Imagens ilustrativas de estilos de unhas. Clique para ampliar.</p>
+<div class="gal rv">
+<button><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=1200&q=80" alt="Unhas decoradas escuras" loading="lazy"></button>
+<button><img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=900&q=80" alt="Nail art vermelha" loading="lazy"></button>
+<button><img src="https://images.unsplash.com/photo-1599948128020-9a44505b0d1b?w=900&q=80" alt="Esmaltes" loading="lazy"></button>
+<button><img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?w=900&q=80" alt="Unhas nude" loading="lazy"></button>
+<button><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?w=1200&q=80" alt="Manicure em atendimento" loading="lazy"></button>
+<button><img src="https://images.unsplash.com/photo-1604902396830-aca29e19b067?w=900&q=80" alt="Unhas em rosa" loading="lazy"></button>
+</div></div></section>
+
+<section><div class="wrap">
+<span class="eyebrow rv">Como funciona</span>
+<h2 class="rv">Agendar é simples</h2>
+<div class="steps">
+<div class="step rv"><h3>Chame no WhatsApp</h3><p>Envie uma mensagem para (92) 99975-8225.</p></div>
+<div class="step rv"><h3>Escolha o serviço</h3><p>Conte o que você quer fazer e combine o horário.</p></div>
+<div class="step rv"><h3>Venha ao estúdio</h3><p>Rua Gabriel Gonçalves, 83, Aleixo, de segunda a sábado.</p></div>
+</div></div></section>
+
+<section id="faq" style="background:var(--nude)"><div class="wrap">
+<span class="eyebrow rv">Perguntas frequentes</span>
+<h2 class="rv">Dúvidas comuns</h2>
+<div class="faq rv">
+<div class="q"><button>Como faço para agendar?</button><div class="a"><p>Chame no WhatsApp (92) 99975-8225 e combine o serviço e o horário.</p></div></div>
+<div class="q"><button>Qual o horário de funcionamento?</button><div class="a"><p>De segunda a sábado, das 9h às 20h. Domingo o estúdio fica fechado.</p></div></div>
+<div class="q"><button>Onde fica o estúdio?</button><div class="a"><p>Na Rua Gabriel Gonçalves, 83, no bairro Aleixo, em Manaus. Use o botão de rota na seção de contato.</p></div></div>
+<div class="q"><button>Quais formas de pagamento são aceitas?</button><div class="a"><p>Cartões de crédito e débito, Pix, transferência e dinheiro. Confirme os detalhes no atendimento.</p></div></div>
+<div class="q"><button>Atendem crianças?</button><div class="a"><p>Sim, o estúdio atende adultos e crianças. Combine pelo WhatsApp.</p></div></div>
+<div class="q"><button>Quanto custa?</button><div class="a"><p>Os valores variam conforme o serviço. Chame no WhatsApp para receber a informação.</p></div></div>
+</div></div></section>
+
+<section class="contact" id="contato"><div class="wrap grid">
+<div class="rv">
+<span class="eyebrow">Localização e contato</span>
+<h2>Venha nos visitar</h2>
+<ul>
+<li><b>Endereço</b>Rua Gabriel Gonçalves, 83 (altos), Aleixo, Manaus - AM, CEP 69060-010</li>
+<li><b>Horário</b>Segunda a sábado, 9h às 20h</li>
+<li><b>WhatsApp</b>(92) 99975-8225</li>
+</ul>
+<div class="cta">
+<a class="btn btn-dark" href="https://wa.me/5592999758225" target="_blank" rel="noopener">WhatsApp</a>
+<a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Gabriel+Gon%C3%A7alves+83+Aleixo+Manaus+AM" target="_blank" rel="noopener">Como chegar</a>
+</div></div>
+<div class="rv"><iframe title="Mapa" loading="lazy" src="https://www.google.com/maps?q=Rua+Gabriel+Gon%C3%A7alves+83+Aleixo+Manaus+AM&output=embed"></iframe></div>
+</div></section>
+
+<section class="final"><div class="wrap rv">
+<h2>Reserve seu horário e cuide das suas unhas</h2>
+<p>Fale com o estúdio pelo WhatsApp e combine o melhor dia para você.</p>
+<a class="btn btn-gold" href="https://wa.me/5592999758225?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+</div></section>
+
+<footer><div class="wrap">
+<div class="grid">
+<div><h4>AM Nail Art Studio</h4><p>Estúdio de unhas<br>Rua Gabriel Gonçalves, 83, Aleixo, Manaus - AM<br>Seg a sáb, 9h às 20h</p></div>
+<div><h4>Links</h4><ul><li><a href="#sobre">Sobre</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#faq">Dúvidas</a></li></ul></div>
+<div><h4>Contato</h4><ul><li><a href="https://wa.me/5592999758225" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="#contato">Localização</a></li></ul></div>
+</div>
+<div class="preview">Prévia de site — proposta criada por Renan, divulgação digital em Manaus. Este não é o site oficial da empresa.</div>
+</div></footer>
+
+<div class="lb" id="lb"><button class="x" aria-label="Fechar">&times;</button><button class="p" aria-label="Anterior">&#8249;</button><img alt=""><button class="n" aria-label="Próxima">&#8250;</button></div>
+
+<div class="float"><a class="wa" href="https://wa.me/5592999758225" target="_blank" rel="noopener" aria-label="Fale conosco no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.800 3 3 8.800 3 16c0 2.300.600 4.500 1.700 6.400L3 29l6.800-1.800A13 13 0 1 0 16 3zm0 23.700c-2 0-3.900-.5-5.600-1.500l-.4-.2-4 1 1.100-3.900-.3-.4A10.700 10.700 0 1 1 16 26.700zm5.900-8c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.2-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.300-.2-.3 0-.5.100-.7l.5-.6c.2-.2.200-.3.300-.5.100-.2.100-.4 0-.6-.1-.2-.7-1.800-1-2.400-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.200-1.200 2.900s1.200 3.400 1.400 3.600c.2.200 2.400 3.700 5.800 5.200.8.400 1.500.6 2 .8.800.3 1.600.2 2.200.1.700-.1 1.900-.8 2.200-1.500.3-.8.300-1.400.2-1.500-.1-.2-.3-.3-.6-.4z"/></svg></a></div>
+
+<script>
+(function(){
+var hd=document.getElementById('hd'),pg=document.getElementById('prog'),hb=document.getElementById('hbg');
+function sc(){var y=window.scrollY,h=document.documentElement.scrollHeight-innerHeight;pg.style.width=(h>0?y/h*100:0)+'%';hd.classList.toggle('solid',y>60);hd.classList.remove('top');if(y<innerHeight&&!matchMedia('(prefers-reduced-motion:reduce)').matches)hb.style.transform='translateY('+y*.25+'px)'}
+addEventListener('scroll',sc,{passive:true});sc();
+var bg=document.getElementById('bg'),mn=document.getElementById('menu');
+bg.onclick=function(){bg.classList.toggle('open');mn.classList.toggle('open')};
+mn.querySelectorAll('a').forEach(function(a){a.onclick=function(){bg.classList.remove('open');mn.classList.remove('open')}});
+var io=new IntersectionObserver(function(es){es.forEach(function(e,i){if(e.isIntersecting){setTimeout(function(){e.target.classList.add('in')},(i%4)*90);io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+document.querySelectorAll('.tab').forEach(function(t){t.onclick=function(){document.querySelectorAll('.tab,.panel').forEach(function(x){x.classList.remove('on')});t.classList.add('on');document.querySelector('[data-p="'+t.dataset.t+'"]').classList.add('on')}});
+document.querySelectorAll('.q button').forEach(function(b){b.onclick=function(){var q=b.parentNode,a=q.querySelector('.a'),open=q.classList.contains('on');document.querySelectorAll('.q').forEach(function(o){o.classList.remove('on');o.querySelector('.a').style.maxHeight=0});if(!open){q.classList.add('on');a.style.maxHeight=a.scrollHeight+'px'}}});
+var imgs=[].slice.call(document.querySelectorAll('.gal img')),lb=document.getElementById('lb'),li=lb.querySelector('img'),cur=0;
+function show(i){cur=(i+imgs.length)%imgs.length;li.src=imgs[cur].src.replace('w=900','w=1600').replace('w=1200','w=1600');li.alt=imgs[cur].alt;lb.classList.add('on')}
+imgs.forEach(function(im,i){im.parentNode.onclick=function(){show(i)}});
+lb.querySelector('.x').onclick=function(){lb.classList.remove('on')};
+lb.querySelector('.p').onclick=function(e){e.stopPropagation();show(cur-1)};
+lb.querySelector('.n').onclick=function(e){e.stopPropagation();show(cur+1)};
+lb.onclick=function(e){if(e.target===lb)lb.classList.remove('on')};
+addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+})();
+</script>
+</body>
+</html>
