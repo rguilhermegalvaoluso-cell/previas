@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lanche Canaã — Japiim, Manaus</title>
+<meta name="description" content="Lanche Canaã, lanchonete no Japiim, em Manaus. Chame no WhatsApp e confira o cardápio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#c42d1b;--red2:#e0452f;--mus:#f2b134;--cream:#fff6e8;--cream2:#f8e9d2;--dark:#2a1710;--dark2:#3b2218;--muted:#6f5a4d;--r:20px;--sh:0 14px 40px rgba(42,23,16,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--cream);color:var(--dark);font-family:'DM Sans',sans-serif;line-height:1.65;overflow-x:hidden;padding-top:38px}
+h1,h2,h3{font-family:'Fraunces',serif;line-height:1.12}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+section{padding:92px 0}
+.eyebrow{color:var(--red);letter-spacing:.2em;text-transform:uppercase;font-size:.76rem;font-weight:700;margin-bottom:12px;display:block}
+h2{font-size:clamp(2rem,4.6vw,3.1rem);margin-bottom:16px}
+.lead{color:var(--muted);max-width:620px}
+.preview{position:absolute;top:0;left:0;right:0;min-height:38px;background:var(--dark);color:var(--mus);font-size:.72rem;display:flex;align-items:center;justify-content:center;text-align:center;padding:4px 10px;z-index:120;line-height:1.25}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:var(--mus);z-index:200}
+header{position:fixed;top:38px;left:0;right:0;z-index:100;transition:.3s;padding:16px 0}
+header.solid{background:rgba(255,246,232,.9);backdrop-filter:blur(14px);padding:8px 0;box-shadow:0 6px 24px rgba(42,23,16,.12);top:0}
+.nav{display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:'Fraunces',serif;font-weight:800;font-size:1.45rem;color:#fff;transition:.3s}
+.logo b{color:var(--mus)}
+header.solid .logo{color:var(--dark)}header.solid .logo b{color:var(--red)}
+nav ul{display:flex;gap:28px;list-style:none}
+nav a{font-size:.92rem;font-weight:500;color:#fff;position:relative;padding:4px 0;transition:.3s}
+header.solid nav a{color:var(--dark)}
+nav a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--mus);transition:.3s}
+nav a:hover::after{width:100%}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;position:relative}
+.burger span{position:absolute;left:10px;right:10px;height:2px;background:#fff;transition:.3s}
+header.solid .burger span{background:var(--dark)}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
+.burger.open span:nth-child(1){top:21px;transform:rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){top:21px;transform:rotate(-45deg)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:700;font-size:.98rem;border:2px solid var(--mus);transition:.3s;cursor:pointer;font-family:inherit}
+.btn.pri{background:var(--mus);color:var(--dark)}
+.btn.pri:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(242,177,52,.45)}
+.btn.ghost{color:#fff;border-color:rgba(255,255,255,.7)}
+.btn.ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-3px)}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.btn.red:hover{background:var(--red2);transform:translateY(-3px);box-shadow:0 12px 28px rgba(196,45,27,.35)}
+.btn svg{width:20px;height:20px;fill:currentColor}
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;margin-top:-38px;padding:150px 0 110px;color:#fff}
+.hero-bg{position:absolute;inset:-70px 0;background:url('https://images.unsplash.com/photo-1550317138-10000687a72b?w=1800&q=80') center/cover;will-change:transform}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(42,23,16,.94) 18%,rgba(42,23,16,.6) 65%,rgba(42,23,16,.78));z-index:1}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{font-size:clamp(2.5rem,7vw,5rem);font-weight:800;max-width:780px;margin-bottom:22px}
+.hero h1 em{color:var(--mus);font-style:italic}
+.hero p{font-size:1.15rem;color:#f1e3cf;max-width:540px;margin-bottom:32px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;width:26px;height:44px;border:2px solid var(--mus);border-radius:20px}
+.scroll::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;border-radius:2px;background:var(--mus);transform:translateX(-50%);animation:sc 1.6s infinite}
+@keyframes sc{0%{opacity:1;top:8px}100%{opacity:0;top:24px}}
+.hero .wrap>*{animation:up .9s both}
+.hero .wrap>*:nth-child(2){animation-delay:.15s}.hero .wrap>*:nth-child(3){animation-delay:.3s}.hero .wrap>*:nth-child(4){animation-delay:.45s}
+@keyframes up{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+.strip{padding:0;margin-top:-64px;position:relative;z-index:5}
+.cards4{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.hl{background:#fff;border-radius:var(--r);padding:26px;box-shadow:var(--sh);transition:.3s;border-bottom:4px solid var(--mus)}
+.hl:hover{transform:translateY(-6px);border-color:var(--red)}
+.hl svg{width:34px;height:34px;stroke:var(--red);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.hl h3{font-size:1.1rem;margin-bottom:6px}
+.hl p{color:var(--muted);font-size:.93rem}
+.two{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
+.frame{position:relative}
+.frame img{border-radius:var(--r);width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:var(--sh);position:relative;z-index:1}
+.frame::before{content:"";position:absolute;inset:22px -22px -22px 22px;border:3px solid var(--mus);border-radius:var(--r)}
+.about p{color:var(--muted);margin-bottom:16px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px;margin-top:40px}
+.svc{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);transition:.35s}
+.svc:hover{transform:translateY(-8px);box-shadow:0 22px 50px rgba(196,45,27,.22)}
+.svc .im{overflow:hidden;aspect-ratio:4/3}
+.svc img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.svc:hover img{transform:scale(1.1)}
+.svc div.t{padding:22px}
+.svc h3{font-size:1.3rem;margin-bottom:6px}
+.svc p{color:var(--muted);font-size:.95rem}
+.note{margin-top:28px;background:var(--cream2);border-radius:var(--r);padding:20px 24px;color:var(--muted)}
+.dark{background:var(--dark);color:var(--cream)}
+.dark .lead{color:#d9c5ad}.dark .eyebrow{color:var(--mus)}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:14px;margin-top:40px}
+.mosaic button{border:0;padding:0;border-radius:16px;overflow:hidden;cursor:zoom-in;position:relative;background:#000}
+.mosaic button:nth-child(1){grid-column:span 2;grid-row:span 2}
+.mosaic button:nth-child(4){grid-row:span 2}
+.mosaic button:nth-child(5){grid-column:span 2}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.mosaic button:hover img{transform:scale(1.08);filter:brightness(1.1)}
+.cap{font-size:.82rem;color:#c9b49a;margin-top:14px}
+.lb{position:fixed;inset:0;background:rgba(20,10,6,.95);z-index:300;display:none;align-items:center;justify-content:center;padding:20px}
+.lb.on{display:flex}
+.lb img{max-height:86vh;max-width:92vw;border-radius:12px}
+.lb button{position:absolute;background:rgba(255,255,255,.14);border:0;color:#fff;width:50px;height:50px;border-radius:50%;font-size:1.6rem;cursor:pointer;transition:.3s}
+.lb button:hover{background:var(--mus);color:var(--dark)}
+.lb .x{top:20px;right:20px}.lb .pv{left:16px;top:50%}.lb .nx{right:16px;top:50%}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px;margin-top:44px;counter-reset:s}
+.step{position:relative;padding:30px 24px;background:#fff;border-radius:var(--r);box-shadow:var(--sh);counter-increment:s}
+.step::before{content:counter(s);font-family:'Fraunces',serif;font-weight:800;font-size:2.6rem;color:var(--mus);display:block;line-height:1;margin-bottom:10px}
+.step h3{font-size:1.15rem;margin-bottom:6px}.step p{color:var(--muted);font-size:.95rem}
+.faq{max-width:820px;margin:40px auto 0}
+.qa{background:#fff;border-radius:16px;margin-bottom:12px;box-shadow:0 4px 16px rgba(42,23,16,.07);overflow:hidden}
+.qa button{width:100%;text-align:left;background:none;border:0;padding:20px 24px;font:700 1.02rem 'DM Sans',sans-serif;color:var(--dark);display:flex;justify-content:space-between;gap:16px;cursor:pointer;align-items:center}
+.qa button i{width:14px;height:14px;position:relative;flex:none}
+.qa button i::before,.qa button i::after{content:"";position:absolute;background:var(--red);transition:.3s}
+.qa button i::before{left:0;right:0;top:6px;height:2px}.qa button i::after{top:0;bottom:0;left:6px;width:2px}
+.qa.open button i::after{transform:rotate(90deg);opacity:0}
+.qa .a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.qa .a p{padding:0 24px 22px;color:var(--muted)}
+.loc{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:stretch;margin-top:36px}
+.info{background:#fff;border-radius:var(--r);padding:32px;box-shadow:var(--sh)}
+.info h3{font-size:1.2rem;margin:18px 0 4px}.info h3:first-child{margin-top:0}
+.info p{color:var(--muted)}
+.info .cta{margin-top:24px}
+.map{border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);min-height:380px}
+.map iframe{width:100%;height:100%;min-height:380px;border:0}
+.final{background:linear-gradient(120deg,var(--red),#8f1c10);color:#fff;text-align:center;padding:90px 0}
+.final h2{max-width:720px;margin-inline:auto}.final p{max-width:560px;margin:0 auto 30px;color:#ffe3d6}
+footer{background:var(--dark);color:#d9c5ad;padding:60px 0 30px;font-size:.93rem}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;margin-bottom:36px}
+footer h4{color:#fff;font-family:'Fraunces',serif;margin-bottom:10px}
+footer li{list-style:none;margin-bottom:6px}footer a:hover{color:var(--mus)}
+.fb{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;text-align:center;font-size:.8rem;color:var(--mus)}
+.fl{position:fixed;right:18px;bottom:18px;z-index:150;display:flex;flex-direction:column;gap:12px;align-items:flex-end}
+.fab{width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.3);position:relative;transition:.3s}
+.fab:hover{transform:scale(1.1)}
+.fab svg{width:32px;height:32px;fill:#fff}
+.wa{background:#25D366;animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55),0 8px 22px rgba(0,0,0,.3)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0),0 8px 22px rgba(0,0,0,.3)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 8px 22px rgba(0,0,0,.3)}}
+.tip{position:absolute;right:72px;background:var(--dark);color:#fff;padding:7px 14px;border-radius:10px;font-size:.85rem;white-space:nowrap;opacity:0;pointer-events:none;transform:translateX(8px);transition:.3s}
+.fab:hover .tip{opacity:1;transform:none}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media(max-width:860px){
+section{padding:70px 0}
+.burger{display:block}
+nav ul{position:fixed;top:0;right:-100%;width:min(300px,80vw);height:100vh;background:var(--dark);flex-direction:column;padding:100px 30px;gap:22px;transition:.4s;box-shadow:-10px 0 40px rgba(0,0,0,.4)}
+nav ul.open{right:0}
+nav a,header.solid nav a{color:#fff;font-size:1.1rem}
+.burger{z-index:2}
+header.menu .burger span{background:#fff}
+.two,.loc,.fg{grid-template-columns:1fr}
+.two{gap:44px}
+.frame::before{inset:14px -10px -14px 10px}
+.mosaic{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+.mosaic button:nth-child(5){grid-column:span 2}
+.fab{width:56px;height:56px}
+.lb .pv{left:8px}.lb .nx{right:8px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="preview">Prévia de site — proposta criada por Renan, divulgação digital em Manaus. Este não é o site oficial da empresa.</div>
+<div id="prog"></div>
+<header id="hd"><div class="wrap nav">
+<a href="#topo" class="logo">Lanche <b>Canaã</b></a>
+<nav><ul id="menu">
+<li><a href="#sobre">Sobre</a></li><li><a href="#cardapio">Cardápio</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#pedido">Como pedir</a></li><li><a href="#faq">Dúvidas</a></li><li><a href="#contato">Contato</a></li>
+</ul></nav>
+<button class="burger" id="bg" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+</div></header>
+
+<main id="topo">
+<section class="hero"><div class="hero-bg" id="hbg"></div>
+<div class="wrap">
+<span class="eyebrow" style="color:var(--mus)">Lanchonete no Japiim, Manaus</span>
+<h1>Lanche bom, <em>pedido fácil</em>, direto no seu WhatsApp.</h1>
+<p>Na Avenida Rodrigo Otávio, o Lanche Canaã atende você com lanches e salgados. Chame no WhatsApp, veja o cardápio do dia e faça seu pedido.</p>
+<div class="cta">
+<a class="btn pri" href="https://wa.me/5592992431482?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20ver%20o%20card%C3%A1pio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.600-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.500 15.200L2 22l4.900-1.500A10 10 0 1 0 12 2z"/></svg>Pedir pelo WhatsApp</a>
+<a class="btn ghost" href="#cardapio">Ver cardápio</a>
+</div></div>
+<div class="scroll"></div></section>
+
+<section class="strip"><div class="wrap cards4">
+<div class="hl rv"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.800 7 12 7 12z"/><circle cx="12" cy="10" r="2.500"/></svg><h3>Japiim</h3><p>Av. Rodrigo Otávio, 1655, Manaus.</p></div>
+<div class="hl rv"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3.500-7.100L21 3v5h-5"/><path d="M8 12h4l2 3"/></svg><h3>Atendimento rápido</h3><p>Fale pelo WhatsApp e tire dúvidas na hora.</p></div>
+<div class="hl rv"><svg viewBox="0 0 24 24"><path d="M3 11a8 8 0 0 1 16 0v1H3z"/><path d="M2 16h20M5 20h14"/></svg><h3>Lanches e salgados</h3><p>Opções para o lanche, o intervalo ou a fome do dia.</p></div>
+<div class="hl rv"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><h3>Cardápio no chat</h3><p>Peça o cardápio e os valores atualizados direto no WhatsApp.</p></div>
+</div></section>
+
+<section id="sobre"><div class="wrap two">
+<div class="about rv"><span class="eyebrow">Sobre</span><h2>Uma lanchonete do bairro, feita para o dia a dia</h2>
+<p>O Lanche Canaã fica no Japiim, na Avenida Rodrigo Otávio, e atende quem quer comer bem sem complicação: um lanche, um salgado, uma pausa no meio do dia.</p>
+<p>Para facilitar, o contato é direto pelo WhatsApp. Você pergunta o que tem hoje, combina o pedido e pronto.</p>
+<a class="btn red" href="#contato">Ver como chegar</a></div>
+<div class="frame rv"><img src="https://images.unsplash.com/photo-1509722747041-616f39b57569?w=1000&q=80" alt="Sanduíche servido na tábua" loading="lazy"></div>
+</div></section>
+
+<section id="cardapio" style="background:var(--cream2)"><div class="wrap">
+<span class="eyebrow rv">Cardápio</span><h2 class="rv">O que você encontra</h2>
+<p class="lead rv">Tipos de produto de uma lanchonete. Para saber o que está disponível hoje e os valores, é só chamar no WhatsApp.</p>
+<div class="grid3">
+<article class="svc rv"><div class="im"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900&q=80" alt="Hambúrguer" loading="lazy"></div><div class="t"><h3>Lanches</h3><p>Sanduíches e hambúrgueres para matar a fome.</p></div></article>
+<article class="svc rv"><div class="im"><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=900&q=80" alt="Sanduíche torrado" loading="lazy"></div><div class="t"><h3>Salgados</h3><p>Opções práticas para o lanche da manhã ou da tarde.</p></div></article>
+<article class="svc rv"><div class="im"><img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=900&q=80" alt="Hambúrguer com batatas fritas" loading="lazy"></div><div class="t"><h3>Combos e acompanhamentos</h3><p>Pergunte no WhatsApp quais combinações estão disponíveis.</p></div></article>
+</div>
+<p class="note rv">Imagens ilustrativas. O cardápio oficial e os valores são informados pela lanchonete.</p>
+</div></section>
+
+<section id="galeria" class="dark"><div class="wrap">
+<span class="eyebrow rv">Galeria</span><h2 class="rv">Para dar água na boca</h2>
+<p class="lead rv">Clique nas imagens para ampliar.</p>
+<div class="mosaic" id="mos">
+<button><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=1200&q=80" alt="Hambúrguer artesanal com bebidas" loading="lazy"></button>
+<button><img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=900&q=80" alt="Hambúrguer completo" loading="lazy"></button>
+<button><img src="https://images.unsplash.com/photo-1509722747041-616f39b57569?w=900&q=80" alt="Sanduíche na tábua" loading="lazy"></button>
+<button><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=900&q=80" alt="Ambiente de lanchonete" loading="lazy"></button>
+<button><img src="https://images.unsplash.com/photo-1550317138-10000687a72b?w=1200&q=80" alt="Hambúrguer suculento" loading="lazy"></button>
+</div>
+<p class="cap">Imagens ilustrativas de banco de imagens, não são fotos da lanchonete.</p>
+</div></section>
+
+<section id="pedido"><div class="wrap">
+<span class="eyebrow rv">Como pedir</span><h2 class="rv">Três passos, sem complicação</h2>
+<div class="steps">
+<div class="step rv"><h3>Chame no WhatsApp</h3><p>Toque no botão verde e mande uma mensagem.</p></div>
+<div class="step rv"><h3>Veja o que tem hoje</h3><p>Peça o cardápio e tire suas dúvidas.</p></div>
+<div class="step rv"><h3>Combine seu pedido</h3><p>Confirme o pedido direto com a lanchonete.</p></div>
+</div></div></section>
+
+<section id="faq" style="background:var(--cream2)"><div class="wrap">
+<div style="text-align:center"><span class="eyebrow rv">Dúvidas</span><h2 class="rv">Perguntas frequentes</h2></div>
+<div class="faq">
+<div class="qa rv"><button>Como faço um pedido?<i></i></button><div class="a"><p>Chame no WhatsApp (92) 99243-1482 e combine seu pedido diretamente com a lanchonete.</p></div></div>
+<div class="qa rv"><button>Onde fica o Lanche Canaã?<i></i></button><div class="a"><p>Avenida Rodrigo Otávio, 1655, bairro Japiim, Manaus - AM.</p></div></div>
+<div class="qa rv"><button>Qual o horário de funcionamento?<i></i></button><div class="a"><p>Para saber o horário atualizado, mande uma mensagem no WhatsApp.</p></div></div>
+<div class="qa rv"><button>Como vejo o cardápio e os valores?<i></i></button><div class="a"><p>O cardápio e os valores são enviados pela própria lanchonete no WhatsApp.</p></div></div>
+</div></div></section>
+
+<section id="contato"><div class="wrap">
+<span class="eyebrow rv">Contato</span><h2 class="rv">Venha ou chame</h2>
+<div class="loc">
+<div class="info rv"><h3>Endereço</h3><p>Av. Rodrigo Otávio, 1655<br>Japiim, Manaus - AM<br>CEP 69077-000</p>
+<h3>WhatsApp</h3><p>(92) 99243-1482</p>
+<h3>Horário</h3><p>Consulte pelo WhatsApp.</p>
+<div class="cta"><a class="btn red" href="https://wa.me/5592992431482" target="_blank" rel="noopener">WhatsApp</a><a class="btn red" style="background:none;color:var(--red)" href="https://www.google.com/maps/dir/?api=1&destination=Avenida+Rodrigo+Ot%C3%A1vio+1655+Japiim+Manaus" target="_blank" rel="noopener">Como chegar</a></div></div>
+<div class="map rv"><iframe title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Avenida+Rodrigo+Ot%C3%A1vio+1655+Japiim+Manaus&output=embed"></iframe></div>
+</div></div></section>
+
+<section class="final"><div class="wrap"><h2 class="rv">Bateu a fome? Chame agora.</h2><p class="rv">Peça o cardápio do dia pelo WhatsApp do Lanche Canaã.</p>
+<a class="btn pri rv" href="https://wa.me/5592992431482?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20ver%20o%20card%C3%A1pio." target="_blank" rel="noopener">Pedir pelo WhatsApp</a></div></section>
+</main>
+
+<footer><div class="wrap"><div class="fg">
+<div><h4>Lanche Canaã</h4><p>Av. Rodrigo Otávio, 1655<br>Japiim, Manaus - AM<br>WhatsApp (92) 99243-1482</p></div>
+<div><h4>Links</h4><ul><li><a href="#sobre">Sobre</a></li><li><a href="#cardapio">Cardápio</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#faq">Dúvidas</a></li></ul></div>
+<div><h4>Contato</h4><ul><li><a href="https://wa.me/5592992431482" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://www.google.com/maps/dir/?api=1&destination=Avenida+Rodrigo+Ot%C3%A1vio+1655+Japiim+Manaus" target="_blank" rel="noopener">Rota no Google Maps</a></li></ul></div>
+</div><div class="fb">Prévia de site — proposta criada por Renan, divulgação digital em Manaus. Este não é o site oficial da empresa.</div></div></footer>
+
+<div class="fl"><a class="fab wa" href="https://wa.me/5592992431482?text=Ol%C3%A1%2C%20vim%20pelo%20site." target="_blank" rel="noopener" aria-label="WhatsApp"><span class="tip">Fale conosco</span><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.200-.4-2.300-1.400-.9-.8-1.400-1.700-1.600-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.600-.9-2.200-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.500s1.100 2.900 1.200 3.100c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.6-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.500 15.200L2 22l4.900-1.500A10 10 0 1 0 12 2z"/></svg></a></div>
+<div class="lb" id="lb"><button class="x" aria-label="Fechar">&times;</button><button class="pv" aria-label="Anterior">&#8249;</button><img alt=""><button class="nx" aria-label="Próxima">&#8250;</button></div>
+
+<script>
+(function(){
+var hd=document.getElementById('hd'),pg=document.getElementById('prog'),hb=document.getElementById('hbg');
+var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function onS(){var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+hd.classList.toggle('solid',y>40);pg.style.width=(h>0?y/h*100:0)+'%';
+if(!reduce&&y<innerHeight)hb.style.transform='translateY('+(y*.3)+'px)';}
+addEventListener('scroll',onS,{passive:true});onS();
+var bg=document.getElementById('bg'),mn=document.getElementById('menu');
+function tog(o){mn.classList.toggle('open',o);bg.classList.toggle('open',o);hd.classList.toggle('menu',o)}
+bg.onclick=function(){tog(!mn.classList.contains('open'))};
+mn.querySelectorAll('a').forEach(function(a){a.onclick=function(){tog(false)}});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var sib=[].indexOf.call(e.target.parentNode.children,e.target);e.target.style.transitionDelay=Math.min(sib,5)*90+'ms';e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+document.querySelectorAll('.qa').forEach(function(q){var b=q.querySelector('button'),a=q.querySelector('.a');b.onclick=function(){var o=q.classList.toggle('open');a.style.maxHeight=o?a.scrollHeight+'px':0}});
+var imgs=[].slice.call(document.querySelectorAll('#mos img')),lb=document.getElementById('lb'),li=lb.querySelector('img'),idx=0;
+function show(i){idx=(i+imgs.length)%imgs.length;li.src=imgs[idx].src.replace('w=900','w=1600').replace('w=1200','w=1600');li.alt=imgs[idx].alt}
+imgs.forEach(function(im,i){im.parentNode.onclick=function(){show(i);lb.classList.add('on')}});
+lb.querySelector('.x').onclick=function(){lb.classList.remove('on')};
+lb.querySelector('.pv').onclick=function(){show(idx-1)};
+lb.querySelector('.nx').onclick=function(){show(idx+1)};
+lb.onclick=function(e){if(e.target===lb)lb.classList.remove('on')};
+addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1)});
+})();
+</script>
+</body>
+</html>
